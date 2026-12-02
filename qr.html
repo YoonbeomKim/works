@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#17140f">
+<title>잡부스웍스 · 김윤범 실장</title>
+<meta name="description" content="제주 집수리·누수복구·욕실·방수·도장·철거 — 잡부스웍스 김윤범 실장. 현장 블로그·인스타·유튜브 채널, 무료 사진 진단, 사연 상담.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="잡부스웍스 · 김윤범 실장">
+<meta property="og:description" content="작은 집수리부터 큰 공사까지, 제주 현장을 직접 뛰며 정직하게 해결합니다. 사진 3장이면 무료로 봐드립니다.">
+<meta property="og:url" content="https://yoonbeomkim.github.io/works/qr.html">
+<meta property="og:image" content="https://yoonbeomkim.github.io/works/img/og-image.jpg">
+<link rel="icon" href="favicon.svg">
+<style>
+:root{
+  --ink:#171310; --ink-2:#463a2f; --muted:#7d6f60; --muted-2:#9a8b7b;
+  --paper:#fbf6ee; --card:#fffdf9; --line:#ece1d2; --line-2:#e0d1bb;
+  --accent:#dd5520; --accent-2:#f2793d; --accent-soft:#fceee4;
+  --kakao:#fee500; --kakao-ink:#3c1e1e;
+  --shadow:0 1px 2px rgba(70,45,20,.05), 0 18px 44px -28px rgba(70,45,20,.38);
+  --r:20px; --max:1060px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --ink:#f4ede3; --ink-2:#d9ccbe; --muted:#a3947f; --muted-2:#8a7a68;
+    --paper:#12100d; --card:#1c1814; --line:#2d251f; --line-2:#3d332b;
+    --accent:#f0733a; --accent-2:#f79155; --accent-soft:#2b1e15;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 18px 44px -28px rgba(0,0,0,.9);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo',system-ui,sans-serif;
+  font-size:16px;line-height:1.68;letter-spacing:-.012em;
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:calc(96px + env(safe-area-inset-bottom));
+}
+a{color:inherit;text-decoration:none}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+b,strong{font-weight:700}
+.mono{font-family:'Barlow Condensed','Pretendard',sans-serif;text-transform:uppercase;letter-spacing:.18em;font-weight:600}
+
+/* ---------- layout ---------- */
+.page{max-width:var(--max);margin:0 auto;padding:18px 16px 8px;display:grid;gap:20px}
+@media (min-width:940px){
+  .page{grid-template-columns:minmax(0,392px) minmax(0,1fr);gap:30px;padding:28px 24px 24px;align-items:start}
+  .col-a{position:sticky;top:24px}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;border-radius:26px;color:#f8f1e7;
+  background:
+    radial-gradient(120% 90% at 88% 4%, rgba(240,115,58,.34), transparent 58%),
+    radial-gradient(90% 70% at 0% 100%, rgba(240,115,58,.14), transparent 62%),
+    linear-gradient(158deg,#241e17 0%,#191510 52%,#14110d 100%);
+  box-shadow:0 26px 60px -34px rgba(24,18,12,.9);
+  padding:26px 22px 24px;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.055) 1px, transparent 1px);
+  background-size:3px 3px;opacity:.7;
+}
+.hero>*{position:relative;z-index:1}
+.brand{display:flex;align-items:center;gap:11px}
+.brand-mark{
+  width:42px;height:42px;border-radius:12px;flex:none;display:grid;place-items:center;
+  background:linear-gradient(150deg,var(--accent-2),var(--accent));
+  box-shadow:0 10px 22px -12px rgba(240,115,58,.95);
+}
+.brand-mark svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.brand-tx{display:flex;flex-direction:column;line-height:1.15}
+.brand-tx b{font-size:17px;font-weight:800;letter-spacing:-.03em}
+.brand-tx span{font-family:'Barlow Condensed','Pretendard',sans-serif;font-size:10.5px;letter-spacing:.26em;color:var(--accent-2);margin-top:3px;font-weight:600}
+.hero h1{margin:24px 0 0;font-size:27px;line-height:1.32;font-weight:800;letter-spacing:-.045em}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero .who{margin-top:14px;display:flex;align-items:center;gap:9px;font-size:14.5px;color:rgba(248,241,231,.82)}
+.hero .who .dot{width:5px;height:5px;border-radius:50%;background:var(--accent-2);flex:none}
+.hero .greet{margin-top:16px;font-size:15.5px;line-height:1.72;color:rgba(248,241,231,.9);max-width:34em}
+.hero .greet b{color:#fff;font-weight:700;box-shadow:inset 0 -8px 0 rgba(240,115,58,.22)}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}
+.chips li{
+  font-size:12.5px;font-weight:600;letter-spacing:-.01em;color:rgba(248,241,231,.92);
+  border:1px solid rgba(248,241,231,.2);background:rgba(248,241,231,.06);
+  padding:5px 11px;border-radius:999px;
+}
+.hero-cta{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:22px}
+.btn{display:flex;align-items:center;justify-content:center;gap:7px;border-radius:14px;font-weight:700;font-size:15px;letter-spacing:-.02em;padding:14px 12px;border:1px solid transparent;transition:transform .12s ease,filter .2s ease}
+.btn:active{transform:scale(.985)}
+.btn svg{width:17px;height:17px;flex:none}
+.btn-tel{background:linear-gradient(150deg,var(--accent-2),var(--accent));color:#fff;box-shadow:0 14px 26px -16px rgba(221,85,32,.9)}
+.btn-kakao{background:var(--kakao);color:var(--kakao-ink)}
+.btn-ghost{background:transparent;border-color:var(--line-2);color:var(--ink)}
+.btn-primary{background:var(--ink);color:var(--paper);width:100%}
+@media (prefers-color-scheme: dark){.btn-primary{background:var(--accent);color:#1a1006}}
+.hero-note{margin-top:13px;font-size:12.5px;color:rgba(248,241,231,.62);text-align:center;letter-spacing:-.01em}
+
+/* ---------- sections ---------- */
+.sec{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 18px;box-shadow:var(--shadow)}
+.sec+.sec{margin-top:16px}
+.eyebrow{display:inline-block;font-family:'Barlow Condensed','Pretendard',sans-serif;font-size:11px;letter-spacing:.2em;font-weight:600;color:var(--accent);text-transform:uppercase}
+.sec h2{margin:6px 0 0;font-size:19.5px;line-height:1.38;font-weight:800;letter-spacing:-.04em}
+.sec .lead{margin-top:9px;font-size:14.5px;color:var(--muted);line-height:1.68}
+.sec .lead b{color:var(--ink-2)}
+
+/* ---------- channels ---------- */
+.chan{display:grid;gap:9px;margin-top:16px}
+.chan-a{
+  display:flex;align-items:center;gap:12px;padding:12px 13px;border-radius:15px;
+  border:1px solid var(--line);background:var(--paper);transition:border-color .2s,transform .12s,background .2s;
+}
+.chan-a:active{transform:scale(.99)}
+@media (hover:hover){.chan-a:hover{border-color:var(--line-2);background:var(--card)}}
+.chan-ico{width:38px;height:38px;border-radius:11px;flex:none;display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px;letter-spacing:-.03em}
+.chan-ico.n{background:#03c75a;font-family:'Pretendard',sans-serif}
+.chan-ico.ig{background:linear-gradient(45deg,#f9ce34,#ee2a7b 52%,#6228d7)}
+.chan-ico.yt{background:#ff0033}
+.chan-ico.kk{background:var(--kakao);color:var(--kakao-ink);font-size:13px}
+.chan-ico svg{width:19px;height:19px;stroke:#fff;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.chan-tx{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.35}
+.chan-tx b{font-size:14.5px;font-weight:700;letter-spacing:-.03em}
+.chan-tx span{font-size:12.5px;color:var(--muted);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chan-go{flex:none;font-size:11.5px;font-weight:700;color:var(--accent);border:1px solid var(--line-2);border-radius:999px;padding:5px 10px;letter-spacing:-.02em}
+.follow-note{display:flex;gap:8px;margin-top:14px;padding:11px 12px;border-radius:13px;background:var(--accent-soft);font-size:13px;line-height:1.6;color:var(--ink-2);letter-spacing:-.01em}
+.follow-note span{flex:none;font-size:14px}
+
+/* ---------- resources (accordion) ---------- */
+.res{display:grid;gap:9px;margin-top:16px}
+.res-item{border:1px solid var(--line);border-radius:15px;background:var(--paper);overflow:hidden;transition:border-color .2s}
+.res-item[open]{border-color:var(--line-2);background:var(--card)}
+.res-item summary{
+  list-style:none;cursor:pointer;display:flex;align-items:flex-start;gap:11px;padding:13px 14px;
+  -webkit-tap-highlight-color:transparent;
+}
+.res-item summary::-webkit-details-marker{display:none}
+.res-no{
+  flex:none;width:26px;height:26px;border-radius:9px;display:grid;place-items:center;margin-top:1px;
+  background:var(--accent-soft);color:var(--accent);font-family:'Barlow Condensed','Pretendard',sans-serif;
+  font-size:12.5px;font-weight:700;letter-spacing:.04em;
+}
+.res-tt{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.4}
+.res-tt b{font-size:14.5px;font-weight:700;letter-spacing:-.035em;word-break:keep-all}
+.res-tt span{font-size:12.5px;color:var(--muted);margin-top:3px;letter-spacing:-.01em}
+.res-plus{flex:none;position:relative;width:20px;height:20px;margin-top:3px;border-radius:50%;border:1px solid var(--line-2)}
+.res-plus::before,.res-plus::after{content:"";position:absolute;top:50%;left:50%;background:var(--muted);border-radius:2px;transform:translate(-50%,-50%)}
+.res-plus::before{width:9px;height:1.6px}
+.res-plus::after{width:1.6px;height:9px;transition:transform .22s ease,opacity .22s ease}
+.res-item[open] .res-plus::after{transform:translate(-50%,-50%) rotate(90deg);opacity:0}
+.res-item[open] .res-plus{border-color:var(--accent)}
+.res-item[open] .res-plus::before{background:var(--accent)}
+.res-bd{padding:2px 15px 15px 15px}
+.steps{display:grid;gap:9px;counter-reset:s}
+.steps>li{position:relative;padding-left:22px;font-size:13.8px;line-height:1.72;color:var(--ink-2);letter-spacing:-.012em;word-break:keep-all}
+.steps>li::before{
+  counter-increment:s;content:counter(s);position:absolute;left:0;top:2px;
+  font-family:'Barlow Condensed','Pretendard',sans-serif;font-size:12px;font-weight:700;color:var(--accent-2);
+}
+.steps b{color:var(--ink);font-weight:700}
+.tip{
+  margin-top:12px;padding:11px 12px;border-radius:12px;border:1px dashed var(--line-2);
+  font-size:12.8px;line-height:1.65;color:var(--muted);letter-spacing:-.01em;word-break:keep-all;
+}
+.tip b{display:inline-block;color:var(--accent);margin-right:5px;font-size:11.5px;letter-spacing:.02em}
+.res-cta{display:inline-flex;align-items:center;gap:5px;margin-top:12px;font-size:13px;font-weight:700;color:var(--accent);letter-spacing:-.02em}
+.res-foot{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px;padding-top:13px;border-top:1px solid var(--line)}
+.chip-link{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:600;color:var(--ink-2);border:1px solid var(--line-2);border-radius:999px;padding:7px 12px;letter-spacing:-.02em}
+.chip-link em{font-style:normal;color:var(--accent)}
+
+/* ---------- contact ---------- */
+.contact{background:linear-gradient(165deg,var(--card),var(--paper))}
+.contact-lead{margin-top:12px;font-size:14.5px;line-height:1.75;color:var(--ink-2);letter-spacing:-.015em;word-break:keep-all}
+.contact-lead b{box-shadow:inset 0 -7px 0 var(--accent-soft)}
+.mail-hint{margin-top:8px;font-size:12px;line-height:1.5;color:var(--muted-2);text-align:center;letter-spacing:-.01em}
+.mail-row{display:flex;align-items:center;gap:8px;margin-top:12px;padding:10px 12px;border-radius:13px;background:var(--paper);border:1px solid var(--line)}
+.mail-row code{flex:1;min-width:0;font-family:'JetBrains Mono','Pretendard',monospace;font-size:12.5px;color:var(--ink-2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;-webkit-user-select:all;user-select:all;-webkit-touch-callout:default}
+.btn-mini{
+  flex:none;font:inherit;font-size:12px;font-weight:700;letter-spacing:-.02em;cursor:pointer;
+  color:var(--accent);background:var(--accent-soft);border:1px solid transparent;border-radius:9px;padding:6px 10px;
+}
+.btn-mini.done{color:#fff;background:var(--accent)}
+.btn-row{display:grid;gap:8px;margin-top:10px}
+.btn-row.two{grid-template-columns:1fr 1fr}
+.contact-note{margin-top:12px;font-size:12.5px;line-height:1.65;color:var(--muted);letter-spacing:-.01em;word-break:keep-all}
+#contact .btn-primary{margin-top:14px}
+
+/* ---------- footer ---------- */
+.ft{margin-top:22px;padding:18px 4px 0;border-top:1px solid var(--line);text-align:center}
+.ft-brand{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;font-weight:800;letter-spacing:-.03em}
+.ft-brand i{width:22px;height:22px;border-radius:7px;display:grid;place-items:center;background:linear-gradient(150deg,var(--accent-2),var(--accent))}
+.ft-brand i svg{width:13px;height:13px;stroke:#fff;fill:none;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+.ft p{margin-top:7px;font-size:12.8px;color:var(--muted);letter-spacing:-.01em}
+.ft p a{color:var(--ink-2);font-weight:600}
+.ft .ft-note{max-width:30em;margin:10px auto 0;color:var(--muted-2);line-height:1.6}
+.ft .ft-copy{margin-top:14px;font-family:'Barlow Condensed','Pretendard',sans-serif;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2)}
+
+/* ---------- bottom dock ---------- */
+.dock{
+  position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;gap:8px;
+  padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:var(--paper);
+  background:color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);
+  border-top:1px solid var(--line);
+}
+.dock a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;font-size:14.5px;font-weight:800;letter-spacing:-.03em;padding:13px 8px;border-radius:13px}
+.dock .d-tel{background:linear-gradient(150deg,var(--accent-2),var(--accent));color:#fff}
+.dock .d-kk{background:var(--kakao);color:var(--kakao-ink)}
+@media (max-width:760px){.dock{display:flex}}
+@media (max-width:760px){.hero{padding:24px 18px 20px}.hero h1{font-size:25px}}
+@media (max-width:380px){.hero-cta{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<main class="page">
+
+  <div class="col-a">
+    <header class="hero">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M3 11 12 3l9 8"/><path d="M5.6 9.4V21h12.8V9.4"/><path d="M10 21v-5.6h4V21"/></svg>
+        </span>
+        <span class="brand-tx">
+          <b>잡부스웍스</b>
+          <span>JOBOOTH WORKS</span>
+        </span>
+      </div>
+
+      <h1>물 새고, 바닥 들뜨고,<br>벽이 지저분해질 때<em>.</em></h1>
+
+      <div class="who"><span class="dot"></span>김윤범 실장 · 제주 전지역 출동</div>
+
+      <p class="greet">
+        작은 집수리부터 큰 공사까지, 제주 현장을 직접 뛰며 정직하게 해결합니다.
+        <b>전화 한 통이면 현장부터 보러 갑니다.</b>
+      </p>
+
+      <ul class="chips">
+        <li>누수복구</li><li>욕실</li><li>방수</li><li>도장</li><li>철거</li>
+      </ul>
+
+      <div class="hero-cta">
+        <a class="btn btn-tel" href="tel:050714548990">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L15 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 3 5.2A2 2 0 0 1 5 3z"/></svg>
+          전화 상담
+        </a>
+        <a class="btn btn-kakao" href="https://pf.kakao.com/_tjuxfX/chat" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5c-4.7 0-8.5 3-8.5 6.7 0 2.4 1.6 4.5 4 5.8l-.9 3.2c-.1.4.4.7.7.5l3.7-2.4c.3 0 .7.1 1 .1 4.7 0 8.5-3 8.5-6.7S16.7 3.5 12 3.5z"/></svg>
+          카카오톡
+        </a>
+      </div>
+      <p class="hero-note">대표 상담 0507-1454-8990</p>
+    </header>
+  </div>
+
+  <div class="col-b">
+
+    <!-- ================= 채널 ================= -->
+    <section class="sec" id="channels">
+      <span class="eyebrow">Channels</span>
+      <h2>제주 현장, 그대로 보여드립니다</h2>
+      <p class="lead">제주 현장의 솔직한 수리 과정과 비포·애프터가 올라옵니다. 팔로우·구독·좋아요 눌러두시면 집 고칠 때 큰 도움 됩니다!</p>
+
+      <ul class="chan">
+        <li>
+          <a class="chan-a" href="https://blog.naver.com/jobbooth_jeju" target="_blank" rel="noopener">
+            <span class="chan-ico n" aria-hidden="true">N</span>
+            <span class="chan-tx"><b>네이버 블로그</b><span>현장 사진 · 시공 이야기 · 견적 팁</span></span>
+            <span class="chan-go">이웃추가</span>
+          </a>
+        </li>
+        <li>
+          <a class="chan-a" href="https://www.instagram.com/jobooth.works" target="_blank" rel="noopener">
+            <span class="chan-ico ig" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="#fff" stroke="none"/></svg>
+            </span>
+            <span class="chan-tx"><b>인스타그램</b><span>@jobooth.works · 비포·애프터 영상</span></span>
+            <span class="chan-go">팔로우</span>
+          </a>
+        </li>
+        <li>
+          <a class="chan-a" href="https://www.youtube.com/@joboothworks" target="_blank" rel="noopener">
+            <span class="chan-ico yt" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="4.5" fill="#fff" stroke="none"/><path d="M10 9.2l5.4 2.8L10 14.8z" fill="#ff0033" stroke="none"/></svg>
+            </span>
+            <span class="chan-tx"><b>유튜브</b><span>@joboothworks · 수리 과정을 처음부터</span></span>
+            <span class="chan-go">구독</span>
+          </a>
+        </li>
+        <li>
+          <a class="chan-a" href="https://pf.kakao.com/_tjuxfX/chat" target="_blank" rel="noopener">
+            <span class="chan-ico kk" aria-hidden="true">TALK</span>
+            <span class="chan-tx"><b>카카오톡 상담</b><span>사진 보내고 바로 물어보기</span></span>
+            <span class="chan-go">1:1 채팅</span>
+          </a>
+        </li>
+      </ul>
+
+      <p class="follow-note"><span aria-hidden="true">🔔</span>새 현장이 올라오면 가장 먼저 보실 수 있게, 하나만 눌러두셔도 좋습니다.</p>
+    </section>
+
+    <!-- ================= 소비자 자료 ================= -->
+    <section class="sec" id="guides">
+      <span class="eyebrow">Free Guide</span>
+      <h2>손님들이 가장 많이 물어보는 것</h2>
+      <p class="lead">현장에서 매일 받는 질문들을 정리했습니다. 궁금한 항목을 눌러서 펼쳐 보세요.</p>
+
+      <div class="res">
+
+        <!-- ▼ 자료 추가: 아래 <details class="res-item"> 블록을 통째로 복사해서
+             번호(.res-no)와 제목·내용만 바꾸면 됩니다. PDF나 현장백서 링크는
+             <div class="res-foot"> 안에 <a class="chip-link">로 한 줄 넣으면 됩니다. -->
+
+        <details class="res-item" open>
+          <summary>
+            <span class="res-no">01</span>
+            <span class="res-tt">
+              <b>누수 났을 때, 보험 처리 전 꼭 찍어둘 사진 3가지</b>
+              <span>보험·보상 이야기 전에 이 3장이 있으면 다릅니다</span>
+            </span>
+            <span class="res-plus" aria-hidden="true"></span>
+          </summary>
+          <div class="res-bd">
+            <ol class="steps">
+              <li><b>넓게 한 장</b> — 어느 방, 어느 벽인지 알 수 있게 방 전체를 담아 주세요. 물이 어디서 시작됐는지 설명할 때 가장 먼저 보는 사진입니다.</li>
+              <li><b>가까이 한 장</b> — 젖은 벽지, 곰팡이, 물방울이 번진 범위를 찍어 주세요. 옆에 자나 동전을 두면 크기 비교가 됩니다.</li>
+              <li><b>아래를 한 장</b> — 아래층 천장이나 벽에서 물이 떨어지는 곳. 세대 간 누수는 이 사진이 없으면 보상 이야기가 길어집니다.</li>
+            </ol>
+            <p class="tip"><b>촬영 팁</b>불 켜고 찍기 · 물 떨어지는 모습은 10초 영상으로 · 처음 발견한 날짜와 시간 메모 · 관리사무소나 아래 세대에 알린 시각도 같이 적어두세요.</p>
+            <a class="res-cta" href="#contact">사진만 보내주시면 무료로 봐드립니다 →</a>
+          </div>
+        </details>
+
+        <details class="res-item">
+          <summary>
+            <span class="res-no">02</span>
+            <span class="res-tt">
+              <b>옥상 방수, 실패 안 하는 체크포인트</b>
+              <span>하도(프라이머)·중도·상도, 어디서 갈리는지</span>
+            </span>
+            <span class="res-plus" aria-hidden="true"></span>
+          </summary>
+          <div class="res-bd">
+            <ol class="steps">
+              <li><b>비 온 뒤 2~3일은 피합니다.</b> 바탕이 젖어 있으면 방수층이 뜹니다. 함수율부터 확인하는 게 순서입니다.</li>
+              <li><b>기존 방수 들뜸·먼지 제거가 절반입니다.</b> 바탕 정리 없이 덧방만 하면 1~2년 안에 다시 샙니다.</li>
+              <li><b>하도는 빈틈없이.</b> 균열·파라펫·배수구 주변은 보강포나 테이프로 먼저 잡아줘야 합니다.</li>
+              <li><b>중도는 두께와 회수.</b> 얇게 여러 번, 규정 두께까지. 견적서에 자재와 회수가 적혀 있는지 보세요.</li>
+              <li><b>상도는 자외선 차단 마감.</b> 마감이 없으면 여름 한 철 지나며 표면부터 늙습니다.</li>
+              <li><b>마지막은 배수.</b> 물이 고이는 자리와 드레인 막힘을 확인하고, 양생 시간 전에는 올라가지 않습니다.</li>
+            </ol>
+            <p class="tip"><b>견적 볼 때</b>“몇 회 도포, 어느 자재, 면적 몇 평”이 안 적혀 있으면 그 자리에서 물어보세요. 그게 방수 품질의 8할입니다.</p>
+            <a class="res-cta" href="#contact">우리 옥상은 어떤지 사진으로 확인받기 →</a>
+          </div>
+        </details>
+
+        <details class="res-item">
+          <summary>
+            <span class="res-no">03</span>
+            <span class="res-tt">
+              <b>작은 수리·견적 상담 전에 준비하면 좋은 것</b>
+              <span>사진 2~3장이면 금액과 방법을 먼저 알려드립니다</span>
+            </span>
+            <span class="res-plus" aria-hidden="true"></span>
+          </summary>
+          <div class="res-bd">
+            <ol class="steps">
+              <li><b>사진 2~3장</b> — ① 전체 모습(어느 공간인지) ② 문제 부분 가까이 ③ 아래나 옆에서 한 장 더.</li>
+              <li><b>위치</b> — 동·건물·층수, 엘리베이터나 주차가 되는지. 출동 시간이 확 줄어듭니다.</li>
+              <li><b>증상</b> — 언제부터였는지, 비 온 뒤나 물 쓸 때 더 심해지는지, 전에 고친 적이 있는지.</li>
+              <li><b>원하는 범위</b> — 일부만 손볼지, 전체를 바꿀지. 둘 다 견적을 드릴 수 있습니다.</li>
+              <li><b>가능한 시간</b> — 평일 낮, 저녁, 주말 중 언제 현장이 편하신지.</li>
+            </ol>
+            <p class="tip"><b>이렇게 보내주세요</b>사진과 함께 “언제부터, 어디가, 어느 정도”만 한 줄 적어 보내주시면 답이 훨씬 빨라집니다.</p>
+            <a class="res-cta" href="#contact">사진 보내고 무료 진단 받기 →</a>
+          </div>
+        </details>
+      </div>
+
+      <div class="res-foot">
+        <a class="chip-link" href="https://blog.naver.com/jobbooth_jeju" target="_blank" rel="noopener">블로그에서 더 보기 <em>→</em></a>
+        <a class="chip-link" href="https://www.youtube.com/@joboothworks" target="_blank" rel="noopener">영상으로 보기 <em>→</em></a>
+      </div>
+    </section>
+
+    <!-- ================= 사연 · 사진 진단 ================= -->
+    <section class="sec contact" id="contact">
+      <span class="eyebrow">Story &amp; Diagnosis</span>
+      <h2>말 꺼내기 조심스러운 일도 괜찮습니다</h2>
+      <p class="contact-lead">전화하기 조심스럽거나, 타 업체 시공 후 막막한 사정·고민이 있다면 편하게 사연 보내주세요. <b>현장 실장이 직접 읽고 답변드립니다.</b></p>
+
+      <a class="btn btn-primary" href="mailto:jobooth.works@gmail.com?subject=[잡부스웍스]%20상담%20및%20사연%20문의">이메일로 사연 보내기</a>
+      <p class="mail-hint">메일 앱이 열리지 않으면 아래 주소를 눌러 복사한 뒤 보내주세요.</p>
+      <div class="mail-row">
+        <code>jobooth.works@gmail.com</code>
+        <button class="btn-mini" type="button" data-copy="jobooth.works@gmail.com"><span class="lbl">주소 복사</span></button>
+      </div>
+
+      <div class="btn-row two">
+        <a class="btn btn-ghost" href="tel:050714548990">전화 상담</a>
+        <a class="btn btn-kakao" href="https://pf.kakao.com/_tjuxfX/chat" target="_blank" rel="noopener">카톡으로 사진</a>
+      </div>
+
+      <p class="contact-note">사진은 메일 앱에서 첨부해 주시면 됩니다. 사진 2~3장만 있으면 대략적인 원인과 방법, 비용을 먼저 알려드릴 수 있습니다.</p>
+    </section>
+
+    <footer class="ft">
+      <div class="ft-brand">
+        <i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11 12 3l9 8"/><path d="M5.6 9.4V21h12.8V9.4"/></svg></i>
+        잡부스웍스 <span style="font-weight:600;color:var(--muted)">김윤범 실장</span>
+      </div>
+      <p>누수복구 · 욕실 · 방수 · 도장 · 철거 — 제주 전지역 출동</p>
+      <p><a href="tel:050714548990">0507-1454-8990</a> · <a href="mailto:jobooth.works@gmail.com">jobooth.works@gmail.com</a></p>
+      <p class="ft-note">현장에 있어 전화를 못 받을 때가 있습니다. 문자나 카카오톡 남겨주시면 바로 연락드립니다.</p>
+      <p class="ft-copy">© JOBOOTH WORKS · JEJU</p>
+    </footer>
+
+  </div>
+</main>
+
+<nav class="dock" aria-label="빠른 상담">
+  <a class="d-tel" href="tel:050714548990">전화 상담</a>
+  <a class="d-kk" href="https://pf.kakao.com/_tjuxfX/chat" target="_blank" rel="noopener">카카오톡 상담</a>
+</nav>
+
+<script>
+(function(){
+  var buttons = document.querySelectorAll('[data-copy]');
+  Array.prototype.forEach.call(buttons, function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || '';
+      var label = btn.querySelector('.lbl') || btn;
+      var original = label.textContent;
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'fixed';
+      ta.style.top = '0';
+      ta.style.left = '0';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch(e){ ok = false; }
+      document.body.removeChild(ta);
+      label.textContent = ok ? '복사했어요' : '길게 눌러 복사';
+      btn.classList.toggle('done', ok);
+      setTimeout(function(){
+        label.textContent = original;
+        btn.classList.remove('done');
+      }, 1800);
+    });
+  });
+})();
+</script>
+</body>
+</html>
