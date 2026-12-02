@@ -13,6 +13,7 @@ SEO/GEO(구조화 데이터·FAQ·사이트맵)를 더한 **정적 사이트 빌
 | 파일 | 역할 |
 | --- | --- |
 | `index.html` | 홈페이지 본문 + `<head>` 메타(SEO·Open Graph·Twitter) + JSON-LD 구조화 데이터 |
+| `qr.html` | 명함 QR용 간단 소개 페이지(링크트리형): 채널 바로가기·소비자 자료·사연 메일·무료 사진 진단 |
 | `img/` | 시공 사진 8장 + `og-image.jpg`(1200×630 공유 카드) |
 | `favicon.svg`, `apple-touch-icon.png` | 아이콘 |
 | `robots.txt` | 전체 허용 + Sitemap 안내 + AI 크롤러(GPTBot·ClaudeBot·PerplexityBot 등) 명시 허용 |
