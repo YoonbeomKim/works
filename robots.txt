@@ -1,0 +1,51 @@
+# 잡부스웍스 (JABOOS WORKS) — 제주 누수복구·욕실·방수·철거
+# 검색엔진과 AI 검색 크롤러를 모두 허용합니다.
+# https://yoonbeomkim.github.io/works 은 배포 주소 확정 후 finalize_site.py 가 실제 주소로 바꿉니다.
+
+User-agent: *
+Allow: /
+
+# 국내 검색엔진
+User-agent: Yeti
+Allow: /
+
+User-agent: Daum
+Allow: /
+
+# 구글 (검색 + 이미지 + AI 요약)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# AI 검색·답변 엔진
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# 그 외
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+Sitemap: https://yoonbeomkim.github.io/works/sitemap.xml

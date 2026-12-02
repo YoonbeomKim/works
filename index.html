@@ -1,0 +1,1510 @@
+<!DOCTYPE html>
+<html data-wide lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#0f172a">
+
+<!-- ============================================================
+     잡부스웍스 공개 웹사이트 · 검색(SEO) + AI검색(GEO) 설정
+     배포 전 한 번만: 아래의 https://yoonbeomkim.github.io/works 을 실제 사이트 주소로 치환
+       python3 finalize_site.py --url https://실제주소
+     (index.html · sitemap.xml · robots.txt · llms.txt 한 번에 바뀝니다)
+     검색엔진 소유확인은 아래 주석 두 줄의 content 값만 채우면 됩니다.
+     ============================================================ -->
+<title>잡부스웍스 | 제주 누수복구·욕실·방수·철거 전문</title>
+<meta name="description" content="제주시·서귀포시 전 지역에서 누수 피해 복구와 보험 처리, 욕실 리모델링, 옥상·외벽 방수, 철거·도장을 직접 시공합니다. 대표가 현장을 진단하고 정직한 견적부터 사후관리까지 책임집니다. 상담 0507-1454-8990.">
+<meta name="keywords" content="제주 누수복구, 제주 누수 보험 처리, 제주 욕실 리모델링, 제주 욕실 타일, 제주 옥상 방수, 제주 우레탄 방수, 제주 외벽 방수, 제주 외벽 도장, 제주 철거, 제주 집수리, 애월 집수리, 서귀포 방수, 제주 인테리어, 잡부스웍스">
+<meta name="author" content="잡부스웍스">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large">
+<meta name="yetibot" content="index, follow">
+<!-- <meta name="google-site-verification" content="구글 서치콘솔 인증코드"> -->
+<!-- <meta name="naver-site-verification" content="네이버 서치어드바이저 인증코드"> -->
+
+<link rel="canonical" href="https://yoonbeomkim.github.io/works/">
+<link rel="alternate" hreflang="ko-KR" href="https://yoonbeomkim.github.io/works/">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" as="image" href="img/slide-roof.jpg" fetchpriority="high">
+
+<!-- Open Graph (카카오톡·페이스북·네이버 블로그 공유 미리보기) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="잡부스웍스">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="잡부스웍스 | 제주 누수복구·욕실·방수·철거 전문">
+<meta property="og:description" content="제주 누수복구·욕실 리모델링·옥상·외벽 방수·철거. 진단부터 시공, 사후관리까지 책임지는 제주 서비스 브랜드 잡부스웍스. 상담 0507-1454-8990.">
+<meta property="og:url" content="https://yoonbeomkim.github.io/works/">
+<meta property="og:image" content="https://yoonbeomkim.github.io/works/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="잡부스웍스 — 제주 누수복구·욕실·옥상·외벽 방수">
+
+<!-- Twitter / X 카드 -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="잡부스웍스 | 제주 누수복구·욕실·방수·철거 전문">
+<meta name="twitter:description" content="제주 누수복구·욕실 리모델링·옥상·외벽 방수·철거. 진단부터 시공, 사후관리까지 책임집니다. 상담 0507-1454-8990.">
+<meta name="twitter:image" content="https://yoonbeomkim.github.io/works/img/og-image.jpg">
+
+<!-- 지역 정보 (제주 지역 검색·지도 노출) -->
+<meta name="geo.region" content="KR-49">
+<meta name="geo.placename" content="제주특별자치도 제주시 애월읍">
+<meta name="geo.position" content="33.423077;126.379831">
+<meta name="ICBM" content="33.423077, 126.379831">
+<meta name="format-detection" content="telephone=no">
+<style>
+:root{
+  --navy:#0f172a; --navy-2:#1e293b; --ink:#0b1220;
+  --accent:#ea580c; --accent-2:#f97316;
+  --paper:#f8fafc; --white:#ffffff;
+  --line:#e2e8f0; --line-2:#cbd5e1;
+  --muted:#64748b; --muted-2:#94a3b8;
+  --radius:18px;
+  --shadow-s:0 1px 2px rgba(15,23,42,.06),0 8px 24px -12px rgba(15,23,42,.18);
+  --shadow-m:0 2px 4px rgba(15,23,42,.04),0 24px 60px -28px rgba(15,23,42,.35);
+  --max:1120px;
+}
+*{box-sizing:border-box}
+html{color-scheme:light;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--white);color:var(--ink);
+  font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo',system-ui,sans-serif;
+  font-size:16px;line-height:1.7;letter-spacing:-.01em;
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:calc(70px + env(safe-area-inset-bottom));
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3,h4{margin:0;line-height:1.28;letter-spacing:-.03em;font-weight:800}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+.mono{font-family:'Barlow Condensed','Pretendard',sans-serif;text-transform:uppercase;letter-spacing:.16em;font-weight:600}
+
+/* ---------- header ---------- */
+.hd{
+  position:fixed;inset:0 0 auto 0;z-index:60;
+  transition:background .3s ease,box-shadow .3s ease,border-color .3s ease;
+  border-bottom:1px solid transparent;
+}
+.hd.solid{background:rgba(255,255,255,.94);backdrop-filter:saturate(180%) blur(12px);border-bottom-color:var(--line);box-shadow:0 8px 30px -24px rgba(15,23,42,.5)}
+.hd-in{display:flex;align-items:center;gap:12px;height:66px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;transition:color .3s}
+.hd.solid .brand{color:var(--navy)}
+.brand-mark{width:34px;height:34px;border-radius:9px;background:var(--accent);display:grid;place-items:center;flex:none;box-shadow:0 6px 16px -8px rgba(234,88,12,.9)}
+.brand-mark svg{width:19px;height:19px}
+.brand-tx{display:flex;flex-direction:column;line-height:1.1}
+.brand-tx b{font-size:16px;font-weight:800;letter-spacing:-.04em}
+.brand-tx span{font-family:'Barlow Condensed',sans-serif;font-size:10.5px;letter-spacing:.24em;color:var(--accent-2);font-weight:600;margin-top:2px}
+.nav{display:none;gap:26px;margin-left:auto}
+.nav a{font-size:14.5px;font-weight:600;color:rgba(255,255,255,.78);padding:6px 0;position:relative;transition:color .2s}
+.hd.solid .nav a{color:var(--muted)}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.nav a.on::after{transform:scaleX(1)}
+.nav a.on{color:#fff}
+.hd.solid .nav a.on{color:var(--navy)}
+.hd-call{
+  margin-left:auto;display:inline-flex;align-items:center;gap:7px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  color:#fff;font-weight:700;font-size:14px;padding:9px 14px;border-radius:999px;
+  transition:background .2s,border-color .2s,color .2s;white-space:nowrap
+}
+.hd.solid .hd-call{background:var(--navy);border-color:var(--navy);color:#fff}
+.hd-call svg{width:15px;height:15px}
+.hd-call .short{display:none}
+@media (max-width:540px){
+  .hd-call .num{display:none}
+  .hd-call .short{display:inline}
+  .hd-call{padding:9px 13px;font-size:13.5px}
+}
+.menu-btn{margin-left:8px;width:40px;height:40px;border:1px solid rgba(255,255,255,.25);background:transparent;border-radius:10px;display:grid;place-items:center;color:#fff}
+.hd.solid .menu-btn{color:var(--navy);border-color:var(--line)}
+.menu-btn span{display:block;width:17px;height:1.6px;background:currentColor;position:relative}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:17px;height:1.6px;background:currentColor}
+.menu-btn span::before{top:-5.5px}.menu-btn span::after{top:5.5px}
+.drawer{
+  position:fixed;inset:0;z-index:70;background:var(--navy);color:#fff;
+  padding:calc(18px + env(safe-area-inset-top)) 24px 30px;
+  display:flex;flex-direction:column;gap:2px;
+  transform:translateY(-100%);transition:transform .35s cubic-bezier(.4,0,.2,1);
+}
+.drawer.open{transform:none}
+.drawer-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+.drawer-x{background:transparent;border:0;color:#fff;font-size:26px;line-height:1;padding:6px 4px}
+.drawer a.dl{padding:16px 2px;border-bottom:1px solid rgba(255,255,255,.1);font-size:18px;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+.drawer a.dl small{font-family:'Barlow Condensed',sans-serif;font-size:12px;letter-spacing:.16em;color:var(--muted-2)}
+.drawer .drawer-cta{margin-top:auto;display:flex;flex-direction:column;gap:10px;padding-top:24px}
+.drawer .drawer-cta a{border-radius:12px;padding:14px;text-align:center;font-weight:700}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;padding:14px 22px;font-weight:700;font-size:15.5px;border:1px solid transparent;transition:transform .18s ease,background .2s,box-shadow .2s,border-color .2s;letter-spacing:-.02em}
+.btn:active{transform:translateY(1px)}
+.btn-p{background:var(--accent);color:#fff;box-shadow:0 14px 30px -16px rgba(234,88,12,.9)}
+.btn-p:hover{background:#d94e09}
+.btn-g{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.26)}
+.btn-g:hover{background:rgba(255,255,255,.16)}
+.btn-d{background:var(--navy);color:#fff}
+.btn-k{background:#fee500;color:#3c1e1e}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden;isolation:isolate;
+  min-height:100vh;min-height:min(100svh,980px)}
+.hero::before{content:"";position:absolute;inset:0;z-index:0;
+  background:
+   radial-gradient(900px 520px at 82% 18%,rgba(234,88,12,.18),transparent 62%),
+   linear-gradient(160deg,#0f172a 0%,#131e33 52%,#1b2436 100%)}
+
+/* hero slide show */
+.hero-media{position:absolute;inset:0;z-index:1;overflow:hidden;background:#0b1220}
+.hs{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.7s cubic-bezier(.35,0,.25,1);pointer-events:none}
+.hs.on{opacity:1}
+.hs img{
+  width:100%;height:100%;object-fit:cover;object-position:50% 44%;transform:scale(1.03);
+  filter:saturate(.94) contrast(1.05) brightness(.97);
+  animation-duration:9.5s;animation-timing-function:cubic-bezier(.3,.1,.4,.9);
+  animation-fill-mode:both;animation-play-state:paused
+}
+.hs.on img{animation-play-state:running;will-change:transform}
+.hs.kb1 img{animation-name:kb1}
+.hs.kb2 img{animation-name:kb2}
+.hs.kb3 img{animation-name:kb3}
+.hs.kb4 img{animation-name:kb4}
+.hs.kb5 img{animation-name:kb5}
+@keyframes kb1{from{transform:scale(1.05) translate3d(0,0,0)}to{transform:scale(1.19) translate3d(-1.8%,-2.4%,0)}}
+@keyframes kb2{from{transform:scale(1.18) translate3d(1.4%,1.6%,0)}to{transform:scale(1.04) translate3d(0,0,0)}}
+@keyframes kb3{from{transform:scale(1.04) translate3d(-1.6%,0,0)}to{transform:scale(1.17) translate3d(1.4%,-1.4%,0)}}
+@keyframes kb4{from{transform:scale(1.16) translate3d(0,1.8%,0)}to{transform:scale(1.04) translate3d(-1.2%,0,0)}}
+@keyframes kb5{from{transform:scale(1.06) translate3d(1.2%,0,0)}to{transform:scale(1.18) translate3d(-1.4%,1.6%,0)}}
+
+.hero-media::after{content:"";position:absolute;inset:0;z-index:2;
+  background:linear-gradient(180deg,rgba(11,18,32,.88) 0%,rgba(11,18,32,.62) 26%,rgba(11,18,32,.50) 52%,rgba(11,18,32,.72) 78%,rgba(11,18,32,.96) 100%)}
+.hero-media::before{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;
+  background:radial-gradient(120% 92% at 4% 44%,rgba(11,18,32,.52),rgba(11,18,32,0) 58%)}
+
+/* hero slide show · caption + progress */
+.hs-ui{position:absolute;left:0;right:0;bottom:calc(78px + env(safe-area-inset-bottom));z-index:4;pointer-events:none}
+.hs-ui-in{display:flex;flex-direction:column;align-items:flex-start;gap:9px;pointer-events:auto}
+.hs-cap{display:flex;align-items:center;gap:9px;font-size:12.5px;font-weight:600;color:rgba(226,232,240,.88);
+  text-shadow:0 1px 14px rgba(0,0,0,.55);transition:opacity .35s ease,transform .35s ease}
+.hs-cap.sw{opacity:0;transform:translateY(5px)}
+.hs-cap::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent-2);box-shadow:0 0 0 3px rgba(249,115,22,.24);flex:none}
+.hs-cap b{font-weight:700;color:#fff;letter-spacing:-.015em}
+.hs-nav{display:flex;align-items:center;gap:12px}
+.hs-idx{font-family:'Barlow Condensed',sans-serif;font-size:11.5px;letter-spacing:.16em;color:rgba(255,255,255,.52);display:flex;align-items:baseline;gap:3px}
+.hs-idx b{font-size:13px;color:#fff;letter-spacing:.06em}
+.hs-dots{display:flex;align-items:center;gap:5px}
+.hs-dots button{width:22px;height:20px;border:0;padding:0;background:none;position:relative;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hs-dots button::before{content:"";position:absolute;left:0;right:0;top:50%;height:3px;margin-top:-1.5px;border-radius:99px;background:rgba(255,255,255,.26)}
+.hs-dots button i{position:absolute;left:0;right:0;top:50%;height:3px;margin-top:-1.5px;background:#fff;transform:scaleX(0);transform-origin:left;border-radius:99px}
+.hs-dots button.on i{animation:hsFill 6.8s linear forwards}
+.hs-dots button:focus-visible{outline:2px solid var(--accent-2);outline-offset:4px}
+@keyframes hsFill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+.hero-in{position:relative;z-index:2;padding:calc(104px + env(safe-area-inset-top)) 0 138px;max-width:640px}
+@keyframes heroIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero-in > *{animation:heroIn .95s cubic-bezier(.2,.7,.3,1) both}
+.hero-in > *:nth-child(1){animation-delay:.1s}
+.hero-in > *:nth-child(2){animation-delay:.22s}
+.hero-in > *:nth-child(3){animation-delay:.34s}
+.hero-in > *:nth-child(4){animation-delay:.46s}
+.hero-in > *:nth-child(5){animation-delay:.58s}
+.hero-label{display:inline-flex;align-items:center;gap:9px;font-family:'Barlow Condensed',sans-serif;
+  text-transform:uppercase;letter-spacing:.2em;font-size:12.5px;font-weight:600;color:var(--accent-2);margin-bottom:18px}
+.hero-label::before{content:"";width:26px;height:1px;background:var(--accent)}
+.hero h1{font-size:clamp(31px,8.4vw,54px);line-height:1.22;letter-spacing:-.045em;font-weight:800;text-shadow:0 2px 30px rgba(11,18,32,.55)}
+.hero h1 em{font-style:normal;color:#fff;white-space:nowrap;background-image:linear-gradient(rgba(234,88,12,.38),rgba(234,88,12,.38));background-repeat:no-repeat;background-size:100% .3em;background-position:0 84%;padding:0 2px}
+.hero p.lead{margin-top:18px;font-size:15.5px;line-height:1.75;color:rgba(232,238,246,.88);max-width:500px;text-shadow:0 1px 18px rgba(11,18,32,.5)}
+.hero p.lead b{color:#fff;font-weight:700}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.hero-cta .btn{flex:1 1 200px}
+.hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.hero-chips li{font-size:12.5px;font-weight:600;color:rgba(226,232,240,.9);border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);padding:7px 12px;border-radius:999px;display:flex;align-items:center;gap:6px}
+.hero-chips svg{width:13px;height:13px;color:var(--accent-2);flex:none}
+
+/* ---------- fact bar ---------- */
+.facts{background:var(--white);border-bottom:1px solid var(--line)}
+.facts-in{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.fact{padding:22px 4px;border-right:1px solid var(--line);text-align:center}
+.fact:nth-child(2n){border-right:0}
+.fact b{display:block;font-family:'Barlow Condensed',sans-serif;font-size:26px;letter-spacing:.02em;color:var(--navy);line-height:1.1}
+.fact b i{font-style:normal;font-size:15px;color:var(--accent);margin-left:1px}
+.fact span{display:block;margin-top:5px;font-size:12.5px;color:var(--muted);font-weight:600;letter-spacing:-.01em}
+
+/* ---------- section shell ---------- */
+section{scroll-margin-top:80px}
+.sec{padding:clamp(56px,9vw,104px) 0}
+.sec.alt{background:var(--paper)}
+.sec.dark{background:var(--navy);color:#fff}
+.eyebrow{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.2em;font-size:12.5px;font-weight:600;color:var(--accent);display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.eyebrow::after{content:"";height:1px;flex:1;max-width:60px;background:currentColor;opacity:.5}
+.sec.dark .eyebrow{color:var(--accent-2)}
+.h2{font-size:clamp(24px,5.4vw,36px);letter-spacing:-.045em;line-height:1.3}
+.h2 span{color:var(--accent)}
+.sec-sub{margin-top:14px;color:var(--muted);font-size:15px;line-height:1.8;max-width:640px}
+.sec.dark .sec-sub{color:rgba(203,213,225,.9)}
+.sec-head{margin-bottom:clamp(28px,5vw,46px)}
+
+/* ---------- services ---------- */
+.svc{display:grid;gap:16px}
+.card{
+  position:relative;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 22px 24px;transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;overflow:hidden
+}
+.card::before{content:"";position:absolute;left:0;top:0;height:3px;width:100%;background:linear-gradient(90deg,var(--accent),#fdba74);transform:scaleX(0);transform-origin:left;transition:transform .45s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-m);border-color:#dbe3ee}
+.card:hover::before{transform:scaleX(1)}
+.svc-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:16px}
+.ico{width:46px;height:46px;border-radius:13px;background:#fff4ed;border:1px solid #fed7aa;display:grid;place-items:center;color:var(--accent);flex:none}
+.ico svg{width:23px;height:23px}
+.svc-num{font-family:'Barlow Condensed',sans-serif;font-size:13px;letter-spacing:.18em;color:var(--muted-2);font-weight:600}
+.card h3{font-size:19.5px;letter-spacing:-.04em;margin-bottom:6px}
+.card h3 small{display:block;font-family:'Barlow Condensed',sans-serif;font-size:11.5px;letter-spacing:.18em;color:var(--accent);font-weight:600;margin-bottom:8px}
+.card p.desc{font-size:14px;color:var(--muted);line-height:1.75;margin-bottom:16px}
+.card ul.chk{display:grid;gap:7px}
+.card ul.chk li{font-size:13.5px;color:#334155;line-height:1.55;display:flex;gap:8px;align-items:flex-start}
+.card ul.chk li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--accent);flex:none;margin-top:7px}
+.card .tagline{margin-top:18px;padding-top:14px;border-top:1px dashed var(--line-2);font-size:12.5px;font-weight:700;color:var(--accent);display:flex;align-items:center;gap:6px}
+.card .tagline svg{width:14px;height:14px}
+
+.extra{margin-top:18px;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.extra b{font-size:13px;color:var(--navy);font-weight:800;letter-spacing:-.02em}
+.extra .chips{display:flex;flex-wrap:wrap;gap:7px}
+.extra .chips span{font-size:12.5px;color:#475569;background:var(--paper);border:1px solid var(--line);padding:5px 11px;border-radius:999px;font-weight:600}
+
+/* ---------- principles ---------- */
+.prin{display:grid;gap:0;margin-top:6px;border-top:1px solid rgba(255,255,255,.12)}
+.pr{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.12);align-items:start}
+.pr .n{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:600;color:var(--accent-2);line-height:1.2;letter-spacing:.04em}
+.pr h3{font-size:16.5px;letter-spacing:-.03em;margin-bottom:5px}
+.pr p{font-size:13.5px;color:rgba(203,213,225,.82);line-height:1.7}
+
+/* ---------- waterproof layers ---------- */
+.wp{display:grid;gap:24px;align-items:center}
+.wp-vis{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow-s)}
+.wp-vis svg{width:100%;height:auto;display:block}
+.wp-list{display:grid;gap:12px;margin-top:20px}
+.wp-item{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start}
+.wp-item i{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-style:normal;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:13px;background:var(--navy);color:#fff;flex:none}
+.wp-item:nth-child(2) i{background:#334155}
+.wp-item:nth-child(3) i{background:var(--accent)}
+.wp-item b{display:block;font-size:14.5px;letter-spacing:-.02em}
+.wp-item span{font-size:13px;color:var(--muted);line-height:1.65}
+
+/* ---------- insurance process ---------- */
+.steps{display:grid;gap:0;counter-reset:s;margin-top:8px}
+.step{position:relative;padding:0 0 26px 42px;border-left:1px solid var(--line-2);margin-left:13px}
+.step:last-child{border-left-color:transparent;padding-bottom:0}
+.step::before{counter-increment:s;content:counter(s);position:absolute;left:-14px;top:-2px;width:28px;height:28px;border-radius:50%;background:var(--white);border:1px solid var(--line-2);color:var(--navy);display:grid;place-items:center;font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:600}
+.step.on::before{background:var(--accent);border-color:var(--accent);color:#fff}
+.step h4{font-size:15.5px;letter-spacing:-.03em;margin-bottom:4px}
+.step p{font-size:13.5px;color:var(--muted);line-height:1.7}
+
+/* ---------- cases ---------- */
+.cases{display:grid;gap:16px}
+.case{position:relative;border-radius:var(--radius);overflow:hidden;background:var(--navy);color:#fff;min-height:270px;display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate}
+.case img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;transition:transform .8s cubic-bezier(.2,.6,.2,1)}
+.case::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(15,23,42,.12) 0%,rgba(15,23,42,.55) 52%,rgba(15,23,42,.94) 100%)}
+.case:hover img{transform:scale(1.05)}
+.case.noimg{background:linear-gradient(150deg,#16233b 0%,#0f172a 60%),var(--navy)}
+.case.noimg .pattern{position:absolute;inset:0;z-index:0;opacity:.5;
+  background-image:repeating-linear-gradient(135deg,rgba(249,115,22,.16) 0 2px,transparent 2px 12px)}
+.case-body{position:relative;z-index:2;padding:20px 18px}
+.case-meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.case-meta span{font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.18);letter-spacing:-.01em}
+.case-meta span.hi{background:rgba(234,88,12,.9);border-color:rgba(234,88,12,.9)}
+.case h3{font-size:17px;line-height:1.4;letter-spacing:-.035em}
+.case p{font-size:13px;color:rgba(226,232,240,.82);margin-top:7px;line-height:1.65}
+.case-foot{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:12px;color:rgba(226,232,240,.66)}
+
+/* ---------- contact ---------- */
+.contact{display:grid;gap:22px}
+.cx{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow-s)}
+.cx h3{font-size:17px;margin-bottom:14px;letter-spacing:-.035em}
+.cx-info{display:grid;gap:2px}
+.cx-row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.cx-row:last-child{border-bottom:0}
+.cx-row .ic{width:36px;height:36px;border-radius:10px;background:var(--paper);border:1px solid var(--line);display:grid;place-items:center;color:var(--navy);flex:none}
+.cx-row .ic svg{width:17px;height:17px}
+.cx-row .tx{min-width:0}
+.cx-row .tx b{display:block;font-size:14px;letter-spacing:-.02em}
+.cx-row .tx span{display:block;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cx-row .ar{margin-left:auto;color:var(--muted-2);font-size:16px;flex:none}
+
+form{display:grid;gap:13px}
+.fld{display:grid;gap:6px}
+.fld label{font-size:12.5px;font-weight:700;color:#334155;letter-spacing:-.01em;display:flex;align-items:center;gap:5px}
+.fld label i{font-style:normal;color:var(--accent)}
+.fld input,.fld select,.fld textarea{
+  width:100%;border:1px solid var(--line-2);border-radius:11px;padding:12px 13px;font:inherit;font-size:16px;
+  background:var(--white);color:var(--ink);transition:border-color .2s,box-shadow .2s;appearance:none;-webkit-appearance:none
+}
+.fld textarea{min-height:96px;resize:vertical;line-height:1.65}
+.fld select{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:16px;padding-right:38px}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:0;border-color:var(--accent);box-shadow:0 0 0 3px rgba(234,88,12,.13)}
+.fld .err{font-size:12px;color:#dc2626;display:none}
+.fld.bad input,.fld.bad select{border-color:#fca5a5;background:#fff7f7}
+.fld.bad .err{display:block}
+.grid2{display:grid;gap:13px;grid-template-columns:1fr 1fr}
+form .submit{margin-top:4px;width:100%;padding:16px;border-radius:12px;font-size:16px}
+.fineprint{font-size:11.5px;color:var(--muted);line-height:1.6;text-align:center}
+
+.done{display:none}
+.done.show{display:block;animation:pop .45s cubic-bezier(.2,.7,.3,1)}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.99)}to{opacity:1;transform:none}}
+.done-head{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.done-head .ok{width:34px;height:34px;border-radius:50%;background:#ecfdf5;border:1px solid #a7f3d0;display:grid;place-items:center;color:#059669;flex:none}
+.done-head .ok svg{width:17px;height:17px}
+.done h3{font-size:17px;margin:0}
+.done p.sub{font-size:13px;color:var(--muted);margin-bottom:14px;line-height:1.65}
+.done dl{display:grid;gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:0 0 14px}
+.done dl div{display:grid;grid-template-columns:84px 1fr;gap:10px;padding:10px 13px;border-bottom:1px solid var(--line);font-size:13.5px}
+.done dl div:last-child{border-bottom:0}
+.done dl dt{color:var(--muted);font-size:12.5px;font-weight:700}
+.done dl dd{margin:0;color:var(--ink);word-break:break-word}
+.done-cta{display:grid;gap:9px}
+.done-cta .btn{width:100%;padding:14px}
+.done .again{background:none;border:0;color:var(--muted);font-size:12.5px;text-decoration:underline;margin-top:11px;width:100%}
+
+/* ---------- footer ---------- */
+.ft{background:var(--ink);color:rgba(203,213,225,.72);padding:44px 0 calc(34px + env(safe-area-inset-bottom))}
+.ft .brand{color:#fff;margin-bottom:18px}
+.ft dl{display:grid;gap:7px;margin:0 0 20px;font-size:12.5px;line-height:1.65}
+.ft dl div{display:flex;gap:8px;flex-wrap:wrap}
+.ft dl dt{color:var(--muted-2);min-width:76px;flex:none;font-size:12px}
+.ft dl dd{margin:0;color:rgba(226,232,240,.82)}
+.ft .links{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.ft .links a{font-size:12.5px;border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:7px 12px;color:rgba(226,232,240,.9);font-weight:600}
+.ft .copy{font-size:11.5px;color:rgba(148,163,184,.7);border-top:1px solid rgba(255,255,255,.08);padding-top:16px;line-height:1.6}
+
+/* ---------- sticky bottom ---------- */
+.bbar{
+  position:fixed;left:0;right:0;bottom:0;z-index:55;
+  display:grid;grid-template-columns:1fr 1fr;gap:8px;
+  padding:9px 12px calc(9px + env(safe-area-inset-bottom));
+  background:rgba(255,255,255,.97);backdrop-filter:blur(10px);
+  border-top:1px solid var(--line);box-shadow:0 -10px 30px -22px rgba(15,23,42,.6)
+}
+.bbar a{display:flex;align-items:center;justify-content:center;gap:8px;border-radius:11px;padding:11px 8px;font-weight:800;font-size:14.5px;letter-spacing:-.02em}
+.bbar a svg{width:17px;height:17px;flex:none}
+.bbar a .lb{display:flex;flex-direction:column;align-items:flex-start;line-height:1.2}
+.bbar a .lb b{font-size:14.5px;font-weight:800;letter-spacing:-.02em}
+.bbar a .lb small{font-size:10.5px;font-weight:700;opacity:.7;letter-spacing:.01em;margin-top:1px}
+.bbar .b1{background:var(--navy);color:#fff}
+.bbar .b2{background:#fee500;color:#3c1e1e}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:10px}
+.faq details{background:var(--white);border:1px solid var(--line);border-radius:14px;transition:border-color .2s,box-shadow .2s}
+.faq details[open]{border-color:#fed7aa;box-shadow:var(--shadow-s)}
+.faq summary{list-style:none;cursor:pointer;display:flex;align-items:flex-start;gap:12px;padding:17px 18px;font-size:15px;font-weight:700;letter-spacing:-.025em;color:var(--navy);line-height:1.5}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .q{font-family:'Barlow Condensed',sans-serif;font-size:12.5px;letter-spacing:.14em;color:var(--accent);font-weight:600;flex:none;padding-top:3px}
+.faq summary .ar{margin-left:auto;flex:none;width:18px;height:18px;color:var(--muted-2);transition:transform .25s ease,color .25s ease;margin-top:2px}
+.faq details[open] summary .ar{transform:rotate(180deg);color:var(--accent)}
+.faq .a{padding:0 18px 18px 49px;font-size:14px;color:var(--muted);line-height:1.8}
+.faq .a strong{color:#334155;font-weight:700}
+
+/* ---------- service area ---------- */
+.area-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px;box-shadow:var(--shadow-s)}
+.area-card p{font-size:14px;color:var(--muted);line-height:1.8}
+.area-list{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+.area-list span{font-size:12.5px;font-weight:600;color:#475569;background:var(--paper);border:1px solid var(--line);padding:6px 12px;border-radius:999px}
+.area-list span.hi{background:#fff4ed;border-color:#fed7aa;color:#c2410c}
+.area-note{margin-top:16px;font-size:12.5px;color:var(--muted-2);line-height:1.7}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .rv{opacity:1!important;transform:none!important;transition:none}
+  .case img{transition:none}
+  .hs{transition:opacity .4s linear}
+  .hs img{animation:none!important;transform:none}
+  .hs-dots button.on i{animation:none!important;transform:scaleX(1)}
+  .hs-cap{transition:none}
+  .hero-in > *{animation:none!important}
+}
+
+/* ---------- responsive ---------- */
+@media (min-width:600px){
+  .facts-in{grid-template-columns:repeat(4,1fr)}
+  .fact:nth-child(2n){border-right:1px solid var(--line)}
+  .fact:last-child{border-right:0}
+  .svc{grid-template-columns:1fr 1fr}
+  .cases{grid-template-columns:1fr 1fr}
+  .hero-cta .btn{flex:0 0 auto}
+  .hero-in{padding-bottom:152px}
+}
+@media (min-width:900px){
+  body{padding-bottom:0}
+  .bbar{display:none}
+  .nav{display:flex}
+  .menu-btn{display:none}
+  .hd-call{margin-left:0}
+  .hd-in{height:74px;gap:34px}
+  .hero{min-height:min(100svh,900px);display:flex;align-items:center}
+  .hero-media{width:57%}
+  .hero-media::after{background:
+    linear-gradient(90deg,var(--navy) 0%,rgba(15,23,42,.96) 18%,rgba(15,23,42,.62) 38%,rgba(15,23,42,.26) 66%,rgba(15,23,42,.46) 100%),
+    linear-gradient(180deg,rgba(15,23,42,.34) 0%,rgba(15,23,42,0) 32%,rgba(15,23,42,.30) 100%)}
+  .hero-media::before{background:radial-gradient(70% 120% at 0% 50%,rgba(11,18,32,.48),rgba(11,18,32,0) 70%)}
+  .hero-in{padding:132px 0 104px;max-width:566px}
+  .hs-ui{bottom:26px}
+  .hs-ui-in{flex-direction:row;align-items:center;justify-content:flex-end;gap:20px}
+  .hs-dots button{width:26px}
+  .hero p.lead{font-size:16.5px}
+  .svc{grid-template-columns:repeat(3,1fr);gap:18px}
+  .card{padding:30px 26px 26px}
+  .wp{grid-template-columns:1fr 1.05fr;gap:48px}
+  .cases{grid-template-columns:repeat(2,1fr);gap:18px}
+  .case{min-height:320px}
+  .contact{grid-template-columns:1fr 1.15fr;gap:26px;align-items:start}
+  .cx{padding:26px}
+  .pr{grid-template-columns:62px 1fr;padding:22px 0}
+  .pr .n{font-size:26px}
+  .pr h3{font-size:17.5px}
+  .steps{grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:none;margin-top:26px}
+  .step{border-left:0;border-top:2px solid var(--line-2);margin:0;padding:18px 0 0}
+  .step::before{left:0;top:-15px;width:28px;height:28px;counter-increment:none;content:attr(data-n)}
+  .step.on::before{box-shadow:0 6px 16px -8px rgba(234,88,12,.9)}
+  .step h4{font-size:15px}
+  .ft-in{display:grid;grid-template-columns:1.1fr 1.4fr;gap:40px}
+}
+@media (min-width:1100px){
+  .hero h1{font-size:56px}
+}
+</style>
+<noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
+
+<!-- ================= 구조화 데이터 (Schema.org / JSON-LD) =================
+     구글·네이버·빙·ChatGPT·퍼플렉시티 등이 읽는 사업 정보입니다.
+     본문 FAQ 섹션(#faq)의 질문·답변과 글자를 그대로 일치시켜 두었습니다.
+     ====================================================================== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://yoonbeomkim.github.io/works/#business",
+      "name": "잡부스웍스",
+      "alternateName": ["JABOOS WORKS", "잡부스 웍스"],
+      "description": "잡부스웍스는 제주시·서귀포시 전 지역에서 누수 피해 복구와 보험 처리, 욕실 리모델링, 옥상·외벽 방수, 철거·도장을 직접 시공하는 제주 집수리·인테리어 업체입니다. 대표가 현장을 진단하고, 정직한 견적부터 시공 후 사후관리까지 책임집니다.",
+      "slogan": "대형 브랜드 수준의 기준으로 시공합니다.",
+      "url": "https://yoonbeomkim.github.io/works/",
+      "telephone": "0507-1454-8990",
+      "vatID": "517-40-00668",
+      "foundingDate": "2021-02-15",
+      "founder": { "@type": "Person", "name": "김윤범" },
+      "currenciesAccepted": "KRW",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "장소로 332-1",
+        "addressLocality": "제주시 애월읍",
+        "addressRegion": "제주특별자치도",
+        "postalCode": "63037",
+        "addressCountry": "KR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 33.423077,
+        "longitude": 126.379831
+      },
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "제주특별자치도" },
+        { "@type": "City", "name": "제주시" },
+        { "@type": "City", "name": "서귀포시" },
+        { "@type": "AdministrativeArea", "name": "애월읍" },
+        { "@type": "AdministrativeArea", "name": "한림읍" },
+        { "@type": "AdministrativeArea", "name": "조천읍" },
+        { "@type": "AdministrativeArea", "name": "구좌읍" },
+        { "@type": "AdministrativeArea", "name": "대정읍" },
+        { "@type": "AdministrativeArea", "name": "한경면" }
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "0507-1454-8990",
+          "contactType": "customer service",
+          "areaServed": "KR-49",
+          "availableLanguage": ["ko"]
+        }
+      ],
+      "sameAs": [
+        "https://pf.kakao.com/_tjuxfX",
+        "https://www.instagram.com/jobooth.works",
+        "https://jobboothworks.blogspot.com"
+      ],
+      "knowsAbout": [
+        "제주 누수 피해 복구",
+        "누수 보험 복구",
+        "일상생활배상책임 보험 처리",
+        "욕실 리모델링",
+        "욕실 올철거",
+        "욕실 타일 시공",
+        "옥상 우레탄 방수",
+        "옥상 방수 3단계 공정",
+        "외벽 방수",
+        "외벽 도장",
+        "외벽 발수 코팅",
+        "철거 및 폐기물 처리",
+        "실내 도장",
+        "제주 집수리"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "잡부스웍스 시공 분야",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "누수 피해 복구 · 보험 복구",
+              "description": "천장·벽체 누수 피해를 원상복구하고, 보험 청구에 필요한 공사 내역과 사진 자료 준비, 보험사·손해사정사 협의까지 함께합니다. 제주시·서귀포시 전 지역.",
+              "areaServed": "제주특별자치도"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "욕실 리모델링 · 타일",
+              "description": "욕실 전체 철거부터 3차 방수, 타일, SMC 천장, 도기·수전 세팅까지 한 공정 안에서 조율합니다. 덧방과 올철거 중 상태에 맞는 방법을 제안합니다.",
+              "areaServed": "제주특별자치도"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "옥상·외벽 방수",
+              "description": "제주 기후에 맞춘 우레탄 3단계(하도·중도·상도) 방수와 외벽 발수 코팅, 균열 보수, 배수 주변 마감을 시공합니다.",
+              "areaServed": "제주특별자치도"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "철거 · 폐기물 처리",
+              "description": "상가 원상복구 철거, 주택 내부 철거, 욕실·주방 부분 철거와 폐기물 처리. 철거 이후 욕실·타일·목공·도장 뒷공정까지 이어서 책임집니다.",
+              "areaServed": "제주특별자치도"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "도장 · 페인트",
+              "description": "실내 도장(페인트·에나멜), 외벽 스타코와 도장, 발수 코팅까지 바탕면 정리부터 마감까지 시공합니다.",
+              "areaServed": "제주특별자치도"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://yoonbeomkim.github.io/works/#website",
+      "url": "https://yoonbeomkim.github.io/works/",
+      "name": "잡부스웍스",
+      "inLanguage": "ko-KR",
+      "publisher": { "@id": "https://yoonbeomkim.github.io/works/#business" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://yoonbeomkim.github.io/works/#webpage",
+      "url": "https://yoonbeomkim.github.io/works/",
+      "name": "잡부스웍스 | 제주 누수복구·욕실·방수·철거 전문",
+      "isPartOf": { "@id": "https://yoonbeomkim.github.io/works/#website" },
+      "about": { "@id": "https://yoonbeomkim.github.io/works/#business" },
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://yoonbeomkim.github.io/works/img/og-image.jpg" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://yoonbeomkim.github.io/works/#faq",
+      "isPartOf": { "@id": "https://yoonbeomkim.github.io/works/#webpage" },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "견적 상담은 어떻게 받나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "전화 0507-1454-8990 또는 카카오톡 채널 '잡부스웍스'로 연락 주시고, 현장 사진 3~5장과 지역, 증상을 함께 보내 주시면 범위와 순서를 먼저 안내드립니다. 정확한 금액은 현장을 확인한 뒤 계약서와 함께 안내합니다. 면적, 자재, 철거 범위, 폐기물 양에 따라 달라지기 때문에 전화로 금액을 단정하지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "누수 피해, 보험 처리도 같이 할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 누수로 생긴 천장·벽체 피해를 사진과 공사 내역으로 기록하고, 보험 청구에 필요한 서류 준비와 보험사·손해사정사와의 공사 범위 협의를 함께합니다. 일상생활배상책임 보험이 적용되는 경우가 많지만, 보험금 지급 여부와 범위는 보험사 판단이므로 잡부스웍스가 보장할 수는 없습니다. 보험 접수 전에 무엇이 필요한지 먼저 정리해 드립니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "옥상 우레탄 방수 3단계 공정이란 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "하도·중도·상도 세 단계로 시공하는 것을 말합니다. 하도는 바탕면의 먼지를 정리하고 프라이머를 발라 방수층이 뜨지 않게 붙이는 단계, 중도는 우레탄 방수층을 형성해 물을 막고 구조물의 미세한 움직임을 흡수하는 단계, 상도는 자외선·염분·강풍에 견디는 마감층을 올리는 단계입니다. 배수구와 우수관 주변은 따로 보강합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "제주 전 지역 출동이 가능한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 제주시·서귀포시 전 지역에서 일합니다. 애월·한림·조천·구좌·대정·한경 같은 읍면 지역의 단독주택과 펜션 공사도 직접 방문합니다. 먼 지역은 하루 일정을 조정해야 할 수 있어서 미리 연락 주시면 시간을 맞춰 갑니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "시공 후 AS(하자 보증)는 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "시공 후 생긴 하자는 1년간 무상으로 다시 손봐 드립니다. 어떤 부분이 하자에 해당하는지는 계약서에 적어 두고 시작하고, 연락 주시면 현장 확인부터 다시 나갑니다. 시공 과정은 작업 전·중간·완료 사진으로 기록해 남겨 둡니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "천장에 물이 새는데, 도배만 다시 하면 안 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "원인을 그대로 둔 채 도배만 다시 하면 얼마 지나지 않아 같은 자리가 다시 젖고 곰팡이가 올라옵니다. 윗집 배관, 화장실 방수, 베란다 배수 중 어디서 새는지 먼저 확인하고 원인을 복구한 뒤, 벽과 천장이 완전히 마른 다음에 도배와 도장을 해야 합니다. 잡부스웍스는 원인 확인 없이 마감만 하는 시공은 하지 않습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="hd" id="hd">
+  <div class="wrap hd-in">
+    <a href="#top" class="brand" aria-label="잡부스웍스 홈">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 4l9 6.5"/><path d="M5.5 9.6V20h13V9.6"/><path d="M9.8 20v-5.6h4.4V20"/></svg>
+      </span>
+      <span class="brand-tx"><b>잡부스웍스</b><span>JABOOS WORKS</span></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#service">사업분야</a>
+      <a href="#principle">시공원칙</a>
+      <a href="#waterproof">방수</a>
+      <a href="#insure">보험복구</a>
+      <a href="#case">시공사례</a>
+      <a href="#faq">자주묻는질문</a>
+    </nav>
+    <a class="hd-call" href="tel:050714548990" aria-label="전화 상담 0507-1454-8990">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+      <span class="num">0507-1454-8990</span><span class="short">전화 상담</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="메뉴 열기"><span></span></button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-top">
+    <span class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 4l9 6.5"/><path d="M5.5 9.6V20h13V9.6"/><path d="M9.8 20v-5.6h4.4V20"/></svg>
+      </span>
+      <span class="brand-tx"><b>잡부스웍스</b><span>JABOOS WORKS</span></span>
+    </span>
+    <button class="drawer-x" id="drawerX" aria-label="메뉴 닫기">✕</button>
+  </div>
+  <a class="dl" href="#service">사업분야 <small>Service</small></a>
+  <a class="dl" href="#principle">시공원칙 <small>Principle</small></a>
+  <a class="dl" href="#waterproof">제주형 방수 <small>Waterproof</small></a>
+  <a class="dl" href="#insure">보험 복구 <small>Insurance</small></a>
+  <a class="dl" href="#case">시공사례 <small>Works</small></a>
+  <a class="dl" href="#faq">자주 묻는 질문 <small>FAQ</small></a>
+  <a class="dl" href="#area">서비스 지역 <small>Area</small></a>
+  <a class="dl" href="#contact">상담 신청 <small>Contact</small></a>
+  <div class="drawer-cta">
+    <a class="btn btn-p" href="tel:050714548990">전화 상담 0507-1454-8990</a>
+    <a class="btn btn-k" href="https://pf.kakao.com/_tjuxfX" target="_blank" rel="noopener">카카오톡 채널 상담</a>
+  </div>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-media" id="hsTrack" aria-hidden="true">
+    <figure class="hs kb1 on" data-cap="제주시 도련동 · 옥상 우레탄 3단계 방수">
+      <img src="img/slide-roof.jpg" alt="제주시 도련동 옥상 우레탄 방수 시공 현장" width="1080" height="1920" fetchpriority="high" decoding="async">
+    </figure>
+    <figure class="hs kb2" data-cap="주택 전체 리모델링 · 주방 마감">
+      <img src="img/slide-kitchen.jpg" alt="주택 전체 리모델링 주방 마감 현장" width="1500" height="1500" loading="lazy" decoding="async">
+    </figure>
+    <figure class="hs kb3" data-cap="우레탄 방수 · 하도부터 상도까지">
+      <img src="img/slide-urethane.jpg" alt="옥상 우레탄 방수층 시공 과정" width="1080" height="1920" loading="lazy" decoding="async">
+    </figure>
+    <figure class="hs kb4" data-cap="욕실 리모델링 · 타일·도기 마감">
+      <img src="img/slide-bath.jpg" alt="욕실 리모델링 타일과 도기 마감 현장" width="1100" height="1689" loading="lazy" decoding="async">
+    </figure>
+    <figure class="hs kb5" data-cap="주택 리모델링 · 거실 아트월">
+      <img src="img/slide-living.jpg" alt="주택 리모델링 거실 아트월 마감 현장" width="1500" height="1500" loading="lazy" decoding="async">
+    </figure>
+  </div>
+
+  <div class="hs-ui">
+    <div class="wrap hs-ui-in">
+      <div class="hs-cap" id="hsCapWrap"><b id="hsCap">제주시 도련동 · 옥상 우레탄 3단계 방수</b></div>
+      <div class="hs-nav">
+        <span class="hs-idx"><b id="hsIdx">01</b> / 05</span>
+        <div class="hs-dots" id="hsDots" role="group" aria-label="현장 사진 선택">
+          <button type="button" class="on" aria-current="true" aria-label="1번째 현장 사진"><i></i></button>
+          <button type="button" aria-label="2번째 현장 사진"><i></i></button>
+          <button type="button" aria-label="3번째 현장 사진"><i></i></button>
+          <button type="button" aria-label="4번째 현장 사진"><i></i></button>
+          <button type="button" aria-label="5번째 현장 사진"><i></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="hero-in">
+      <span class="hero-label">Jeju · Leak Repair · Bathroom · Waterproofing</span>
+      <h1>대형 브랜드 수준의<br><em>기준으로</em> 시공합니다.</h1>
+      <p class="lead">제주 누수 피해 복구부터 욕실 리모델링, 옥상·외벽 방수까지.<br>
+      <b>진단부터 시공, 사후관리까지</b> 책임지는 제주 서비스 브랜드 잡부스웍스입니다.</p>
+      <div class="hero-cta">
+        <a class="btn btn-p" href="#contact">무료 현장 진단 신청
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-g" href="tel:050714548990">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+          0507-1454-8990
+        </a>
+      </div>
+      <ul class="hero-chips">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>100% 현장 실사</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>대표 직접 검수</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>시공 후 책임 AS</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FACTS ============ -->
+<div class="facts">
+  <div class="wrap facts-in">
+    <div class="fact"><b>3<i>개</i></b><span>핵심 시공 분야</span></div>
+    <div class="fact"><b>100<i>%</i></b><span>현장 실사 · 투명 견적</span></div>
+    <div class="fact"><b>5<i>원칙</i></b><span>잡부스웍스 시공 기준</span></div>
+    <div class="fact"><b>AS</b><span>시공 후 사후관리 보증</span></div>
+  </div>
+</div>
+
+<!-- ============ SERVICE ============ -->
+<section class="sec" id="service">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">What we do</div>
+      <h2 class="h2">잡부스웍스가 책임지는<br><span>세 가지 시공</span></h2>
+      <p class="sec-sub">단순한 시공 업체가 아닙니다. 문제를 정확히 진단하고, 꼭 필요한 공사만 제안하고, 시공 이후까지 책임집니다.</p>
+    </div>
+
+    <div class="svc">
+      <article class="card rv">
+        <div class="svc-top">
+          <span class="ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7s6 5.6 6 10.2a6 6 0 0 1-12 0C6 8.3 12 2.7 12 2.7Z"/><path d="M9.4 13.2a2.7 2.7 0 0 0 2.7 2.7"/></svg>
+          </span>
+          <span class="svc-num">01</span>
+        </div>
+        <h3><small>Leak &amp; Insurance</small>누수 피해 복구<br>보험 복구</h3>
+        <p class="desc">누수로 생긴 피해를 원상복구합니다. 보험 청구에 필요한 서류와 사진까지 준비합니다.</p>
+        <ul class="chk">
+          <li>천장·벽체 누수 피해 원상복구</li>
+          <li>석고보드 철거 및 교체, 부분 보수</li>
+          <li>도배·바닥재 복구, 전기·조명 복구</li>
+          <li>보험 청구 서류·사진 자료 준비</li>
+          <li>보험사·손해사정사 협의 지원</li>
+        </ul>
+        <div class="tagline">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+          일상생활배상책임 보험 처리까지 함께
+        </div>
+      </article>
+
+      <article class="card rv">
+        <div class="svc-top">
+          <span class="ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13h18v7H3z"/><path d="M6 13V9.5A2.5 2.5 0 0 1 8.5 7h7A2.5 2.5 0 0 1 18 9.5V13"/><path d="M8 7V4.8h8V7"/><path d="M7.5 17h2"/></svg>
+          </span>
+          <span class="svc-num">02</span>
+        </div>
+        <h3><small>Bathroom &amp; Tile</small>욕실 리모델링<br>타일</h3>
+        <p class="desc">철거부터 방수, 타일, 도기 세팅까지 한 공정 안에서 조율합니다. 예산과 상태에 맞춰 제안합니다.</p>
+        <ul class="chk">
+          <li>UBR 욕실 올철거 후 신설</li>
+          <li>덧방·올철거 맞춤 시공</li>
+          <li>3차 방수, SMC 천장 시공</li>
+          <li>도기·수전·거울장·액세서리 세팅</li>
+          <li>맞춤 조적욕조, 줄눈·실리콘 마감</li>
+        </ul>
+        <div class="tagline">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18"/><path d="M12 3v9"/><path d="m7 7 5-4 5 4"/></svg>
+          철거부터 완성까지 한 번에
+        </div>
+      </article>
+
+      <article class="card rv">
+        <div class="svc-top">
+          <span class="ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 4l9 5.5"/><path d="M5 11v9h14v-9"/><path d="M9.5 20v-5h5v5"/><path d="M3 9.5h18"/></svg>
+          </span>
+          <span class="svc-num">03</span>
+        </div>
+        <h3><small>Roof &amp; Exterior</small>옥상 &amp; 외벽<br>방수</h3>
+        <p class="desc">강풍·습기·염무가 심한 제주 기후에 맞춘 우레탄 3단계 방수와 외벽 코팅입니다.</p>
+        <ul class="chk">
+          <li>제주 기후 맞춤 우레탄 3단계 시공</li>
+          <li>하도 – 중도 – 상도 공정 관리</li>
+          <li>균열 보수 및 바탕면 정리</li>
+          <li>외벽 발수 코팅 및 도장</li>
+          <li>옥상 배수·우수관 주변 마감</li>
+        </ul>
+        <div class="tagline">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 16.6A4.5 4.5 0 0 0 18 8h-1.3A7 7 0 1 0 5 15.3"/><path d="M8 19l-2 2M12 19l-2 2M16 19l-2 2"/></svg>
+          제주 날씨를 견디는 방수
+        </div>
+      </article>
+    </div>
+
+    <div class="extra rv">
+      <b>그 외 공정</b>
+      <div class="chips">
+        <span>상가 원상복구 철거</span>
+        <span>주택 내부 철거</span>
+        <span>실내 도장 (페인트·에나멜)</span>
+        <span>외벽 스타코</span>
+        <span>목공·경량철골·파티션</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRINCIPLE ============ -->
+<section class="sec dark" id="principle">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">Our standard</div>
+      <h2 class="h2">잡부스웍스 <span>5대 시공 원칙</span></h2>
+      <p class="sec-sub">저렴한 공사가 아니라, 제대로 된 시공과 사후관리까지 포함한 서비스를 제공합니다. 그 기준을 원칙으로 정해 두고 지킵니다.</p>
+    </div>
+    <div class="prin">
+      <div class="pr rv"><span class="n">01</span><div><h3>대표 직접 현장 진단 및 품질 검수</h3><p>상담이 아니라 현장에서 시작합니다. 대표가 직접 보고 진단하고, 마감까지 기준을 확인합니다.</p></div></div>
+      <div class="pr rv"><span class="n">02</span><div><h3>불필요한 공사를 줄이는 정직한 견적</h3><p>꼭 필요한 공사와 선택 가능한 공사를 구분해 설명합니다. 과잉 공사로 견적을 키우지 않습니다.</p></div></div>
+      <div class="pr rv"><span class="n">03</span><div><h3>100% 현장 실사 및 투명한 공정 안내</h3><p>공사 범위와 비용, 순서를 미리 알려드립니다. 현장 사진과 영상으로 과정을 기록합니다.</p></div></div>
+      <div class="pr rv"><span class="n">04</span><div><h3>검증된 직영 전문 기술팀 책임 시공</h3><p>분야별로 검증된 전문 시공팀이 투입되고, 공정별 품질을 관리합니다.</p></div></div>
+      <div class="pr rv"><span class="n">05</span><div><h3>시공 후 철저한 사후관리(AS) 보증</h3><p>공사가 끝나고 나서가 시작입니다. 하자 발생 시 책임지고 다시 봅니다.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WATERPROOF ============ -->
+<section class="sec alt" id="waterproof">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">Jeju climate</div>
+      <h2 class="h2">제주 기후에 맞춘<br>우레탄 <span>3단계 방수</span></h2>
+      <p class="sec-sub">강한 바람과 높은 습도, 바닷바람의 염분은 방수를 빨리 상하게 합니다. 한 번 바르고 끝내지 않고, 바탕부터 층을 쌓아 올립니다.</p>
+    </div>
+    <div class="wp">
+      <div class="wp-vis rv">
+        <svg viewBox="0 0 440 300" role="img" aria-label="우레탄 방수 3단계 단면 도해">
+          <defs>
+            <linearGradient id="gTop" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f97316"/><stop offset="1" stop-color="#c2410c"/>
+            </linearGradient>
+            <linearGradient id="gMid" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#475569"/><stop offset="1" stop-color="#1e293b"/>
+            </linearGradient>
+          </defs>
+          <rect x="0" y="0" width="440" height="300" fill="#f8fafc"/>
+
+          <!-- rain -->
+          <g stroke="#cbd5e1" stroke-width="2" stroke-linecap="round">
+            <path d="M96 62v14"/><path d="M132 40v14"/><path d="M168 66v14"/><path d="M204 46v14"/><path d="M240 72v14"/>
+          </g>
+          <path d="M120 96c0 6-5 11-11 11s-11-5-11-11 11-19 11-19 11 13 11 19Z" fill="#bae6fd"/>
+          <path d="M186 86c0 7-6 13-13 13s-13-6-13-13 13-22 13-22 13 15 13 22Z" fill="#7dd3fc"/>
+          <path d="M232 108c0 5-4 9-9 9s-9-4-9-9 9-15 9-15 9 10 9 15Z" fill="#bae6fd"/>
+
+          <!-- layers -->
+          <rect x="24" y="204" width="252" height="64" rx="3" fill="#e7e5e4"/>
+          <path d="M24 222h252M24 240h252M24 258h252" stroke="#d6d3d1" stroke-width="1.3"/>
+          <rect x="24" y="190" width="252" height="14" rx="3" fill="#94a3b8"/>
+          <rect x="20" y="166" width="256" height="24" rx="4" fill="url(#gMid)"/>
+          <rect x="16" y="140" width="260" height="26" rx="5" fill="url(#gTop)"/>
+          <path d="M16 140h260" stroke="#fb923c" stroke-width="1.6" stroke-linecap="round"/>
+
+          <!-- labels -->
+          <g stroke="#cbd5e1" stroke-width="1.2">
+            <path d="M280 153h18"/><path d="M280 178h18"/><path d="M280 197h18"/><path d="M280 226h18"/>
+          </g>
+          <g font-family="Pretendard, sans-serif" font-size="14" font-weight="800" fill="#0f172a">
+            <text x="308" y="158">상도</text>
+            <text x="308" y="183" fill="#1e293b">중도</text>
+            <text x="308" y="202" fill="#475569">하도</text>
+            <text x="308" y="231" fill="#78716c" font-weight="700">바탕면</text>
+          </g>
+          <g font-family="Pretendard, sans-serif" font-size="10.5" fill="#94a3b8">
+            <text x="308" y="174">자외선·염분 차단</text>
+            <text x="308" y="199">방수층 · 균열 대응</text>
+            <text x="308" y="218">접착력 확보</text>
+            <text x="308" y="247">콘크리트 슬래브</text>
+          </g>
+          <text x="24" y="290" font-family="Pretendard, sans-serif" font-size="10.5" fill="#94a3b8">잡부스웍스 옥상 방수 단면 (개념도)</text>
+        </svg>
+      </div>
+      <div class="rv">
+        <div class="wp-list">
+          <div class="wp-item"><i>1</i><div><b>하도 — 바탕에 붙는 힘</b><span>바탕면의 먼지와 들뜬 부분을 정리하고 프라이머를 발라 방수층이 뜨지 않게 합니다.</span></div></div>
+          <div class="wp-item"><i>2</i><div><b>중도 — 두께로 버티는 층</b><span>우레탄 방수층을 형성해 물이 스며들지 않게 막고, 구조물의 미세한 움직임을 흡수합니다.</span></div></div>
+          <div class="wp-item"><i>3</i><div><b>상도 — 제주 햇빛과 소금에 대응</b><span>자외선과 염분, 강풍에 견디는 마감층. 배수구와 우수관 주변은 따로 보강합니다.</span></div></div>
+        </div>
+        <div style="margin-top:24px;display:flex;flex-wrap:wrap;gap:10px">
+          <a class="btn btn-d" href="#contact">방수 현장 진단 받기</a>
+          <a class="btn" href="https://jobboothworks.blogspot.com" target="_blank" rel="noopener" style="background:#fff;border-color:var(--line-2);color:var(--navy)">시공 기록 보기</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INSURANCE ============ -->
+<section class="sec" id="insure">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">Insurance claim</div>
+      <h2 class="h2">누수 보험 복구,<br><span>서류부터</span> 함께 준비합니다</h2>
+      <p class="sec-sub">누수 피해는 공사만으로 끝나지 않습니다. 어떤 피해가 있었는지 사진과 내역으로 남겨야 보험 처리가 진행됩니다. 잡부스웍스는 그 준비를 같이 합니다.</p>
+    </div>
+    <div class="steps">
+      <div class="step on rv" data-n="01"><h4>현장 진단</h4><p>누수 지점과 피해 범위를 직접 확인합니다. 원인과 복구 범위를 나눠 설명드립니다.</p></div>
+      <div class="step on rv" data-n="02"><h4>피해 기록</h4><p>천장·벽체·바닥 피해를 사진으로 남기고, 복구에 필요한 공사 내역을 정리합니다.</p></div>
+      <div class="step on rv" data-n="03"><h4>보험 협의</h4><p>보험사와 손해사정사에 제출할 자료를 준비하고, 공사 범위를 함께 조율합니다.</p></div>
+      <div class="step on rv" data-n="04"><h4>복구 시공</h4><p>석고 철거·교체, 도배, 바닥 복구까지 원상에 가깝게 되돌립니다.</p></div>
+      <div class="step on rv" data-n="05"><h4>마감 확인·AS</h4><p>마감 상태를 함께 확인하고, 하자 발생 시 책임지고 다시 봅니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CASES ============ -->
+<section class="sec alt" id="case">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">Selected works</div>
+      <h2 class="h2">현장에서 확인한<br><span>시공 사례</span></h2>
+      <p class="sec-sub">진단하고, 시공하고, 마감까지 확인한 현장들입니다. 공정별 사진과 영상은 공식 블로그에 계속 올리고 있습니다.</p>
+    </div>
+    <div class="cases">
+      <article class="case rv">
+        <img src="img/case-leak.jpg" alt="삼화부영 7차 천장 누수 피해 복구 현장" loading="lazy" width="720" height="680">
+        <div class="case-body">
+          <div class="case-meta"><span class="hi">누수 복구</span><span>아파트</span><span>제주시</span></div>
+          <h3>삼화부영 7차<br>천장 누수 피해 복구 및 마감</h3>
+          <p>천장 석고보드 철거 후 재시공, 도배·마감까지 원상복구.</p>
+          <div class="case-foot">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            제주시 삼화부영 7차
+          </div>
+        </div>
+      </article>
+
+      <article class="case rv">
+        <img src="img/case-bath.jpg" alt="대유대림 아파트 욕실 올철거 리모델링 현장" loading="lazy" width="660" height="680">
+        <div class="case-body">
+          <div class="case-meta"><span class="hi">욕실</span><span>올철거</span><span>UBR</span></div>
+          <h3>대유대림 아파트<br>UBR 욕실 올철거 리모델링</h3>
+          <p>전체 철거 후 3차 방수, 타일, SMC 천장, 도기·수전 세팅.</p>
+          <div class="case-foot">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            제주 대유대림
+          </div>
+        </div>
+      </article>
+
+      <article class="case rv">
+        <img src="img/case-roof.jpg" alt="도련동 신축 빌라 옥상 우레탄 방수 시공 현장" loading="lazy" width="720" height="680">
+        <div class="case-body">
+          <div class="case-meta"><span class="hi">옥상 방수</span><span>신축 빌라</span><span>우레탄 3단계</span></div>
+          <h3>제주시 도련동 신축 빌라<br>옥상 우레탄 방수 3단계</h3>
+          <p>하도·중도·상도 3단계 시공과 균열 보수, 배수 주변 마감.</p>
+          <div class="case-foot">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            제주시 도련동
+          </div>
+        </div>
+      </article>
+
+      <article class="case noimg rv">
+        <div class="pattern"></div>
+        <div class="case-body">
+          <div class="case-meta"><span class="hi">외벽 도장</span><span>펜션</span><span>발수 코팅</span></div>
+          <h3>서귀포 사계포구 펜션<br>외벽 도장 및 발수 코팅</h3>
+          <p>바닷바람을 맞는 외벽, 탄성 코팅과 발수 처리로 마감.</p>
+          <div class="case-foot">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            서귀포 사계포구
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="rv" style="margin-top:18px;text-align:center">
+      <a class="btn" href="https://jobboothworks.blogspot.com" target="_blank" rel="noopener" style="background:#fff;border-color:var(--line-2);color:var(--navy)">공식 블로그에서 현장 기록 보기
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec" id="faq">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">FAQ</div>
+      <h2 class="h2">상담 전에 가장 많이<br><span>물어보시는 것들</span></h2>
+      <p class="sec-sub">견적, 보험 처리, 방수 공정, 출동 지역, AS까지 — 실제 상담에서 자주 나오는 질문만 모았습니다. 더 궁금한 점은 전화 0507-1454-8990으로 바로 물어보셔도 됩니다.</p>
+    </div>
+    <div class="faq">
+      <details class="rv" open>
+        <summary><span class="q">Q1</span>견적 상담은 어떻게 받나요?<svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="a">전화 <strong>0507-1454-8990</strong> 또는 카카오톡 채널 '잡부스웍스'로 연락 주시고, 현장 사진 3~5장과 지역, 증상을 함께 보내 주시면 범위와 순서를 먼저 안내드립니다. 정확한 금액은 현장을 확인한 뒤 계약서와 함께 안내합니다. 면적, 자재, 철거 범위, 폐기물 양에 따라 달라지기 때문에 전화로 금액을 단정하지 않습니다.</div>
+      </details>
+      <details class="rv">
+        <summary><span class="q">Q2</span>누수 피해, 보험 처리도 같이 할 수 있나요?<svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="a">네. 누수로 생긴 천장·벽체 피해를 사진과 공사 내역으로 기록하고, 보험 청구에 필요한 서류 준비와 보험사·손해사정사와의 공사 범위 협의를 함께합니다. 일상생활배상책임 보험이 적용되는 경우가 많지만, 보험금 지급 여부와 범위는 보험사 판단이므로 잡부스웍스가 보장할 수는 없습니다. 보험 접수 전에 무엇이 필요한지 먼저 정리해 드립니다.</div>
+      </details>
+      <details class="rv">
+        <summary><span class="q">Q3</span>옥상 우레탄 방수 3단계 공정이란 무엇인가요?<svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="a">하도·중도·상도 세 단계로 시공하는 것을 말합니다. 하도는 바탕면의 먼지를 정리하고 프라이머를 발라 방수층이 뜨지 않게 붙이는 단계, 중도는 우레탄 방수층을 형성해 물을 막고 구조물의 미세한 움직임을 흡수하는 단계, 상도는 자외선·염분·강풍에 견디는 마감층을 올리는 단계입니다. 배수구와 우수관 주변은 따로 보강합니다.</div>
+      </details>
+      <details class="rv">
+        <summary><span class="q">Q4</span>제주 전 지역 출동이 가능한가요?<svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="a">네. 제주시·서귀포시 전 지역에서 일합니다. 애월·한림·조천·구좌·대정·한경 같은 읍면 지역의 단독주택과 펜션 공사도 직접 방문합니다. 먼 지역은 하루 일정을 조정해야 할 수 있어서 미리 연락 주시면 시간을 맞춰 갑니다.</div>
+      </details>
+      <details class="rv">
+        <summary><span class="q">Q5</span>시공 후 AS(하자 보증)는 어떻게 되나요?<svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="a">시공 후 생긴 하자는 1년간 무상으로 다시 손봐 드립니다. 어떤 부분이 하자에 해당하는지는 계약서에 적어 두고 시작하고, 연락 주시면 현장 확인부터 다시 나갑니다. 시공 과정은 작업 전·중간·완료 사진으로 기록해 남겨 둡니다.</div>
+      </details>
+      <details class="rv">
+        <summary><span class="q">Q6</span>천장에 물이 새는데, 도배만 다시 하면 안 되나요?<svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="a">원인을 그대로 둔 채 도배만 다시 하면 얼마 지나지 않아 같은 자리가 다시 젖고 곰팡이가 올라옵니다. 윗집 배관, 화장실 방수, 베란다 배수 중 어디서 새는지 먼저 확인하고 원인을 복구한 뒤, 벽과 천장이 완전히 마른 다음에 도배와 도장을 해야 합니다. 잡부스웍스는 원인 확인 없이 마감만 하는 시공은 하지 않습니다.</div>
+      </details>
+    </div>
+    <div class="rv" style="margin-top:22px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center">
+      <a class="btn btn-p" href="#contact">상담 신청서 남기기</a>
+      <a class="btn" href="tel:050714548990" style="background:#fff;border-color:var(--line-2);color:var(--navy)">전화 0507-1454-8990</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICE AREA ============ -->
+<section class="sec alt" id="area">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">Service area</div>
+      <h2 class="h2">제주 전 지역,<br><span>직접 나갑니다</span></h2>
+      <p class="sec-sub">제주시·서귀포시 전 지역에서 현장 진단부터 시공, 사후관리까지 직접 진행합니다. 읍면 지역의 단독주택·펜션 공사도 방문합니다.</p>
+    </div>
+    <div class="area-card rv">
+      <p>아파트·주택·구옥·상가·펜션까지 건물 종류를 가리지 않고, 누수 복구·욕실·방수·도장·철거를 한 현장에서 이어서 처리합니다. 먼 지역은 일정을 조정해 방문하니 미리 연락 주세요.</p>
+      <div class="area-list">
+        <span class="hi">제주시</span>
+        <span class="hi">서귀포시</span>
+        <span>애월읍</span>
+        <span>한림읍</span>
+        <span>조천읍</span>
+        <span>구좌읍</span>
+        <span>대정읍</span>
+        <span>한경면</span>
+      </div>
+      <p class="area-note">※ 제주도 외 지역은 이동 일정과 비용을 따로 상담드립니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">Get a quote</div>
+      <h2 class="h2">현장 진단부터<br><span>정직한 견적</span>까지</h2>
+      <p class="sec-sub">아래에 간단히 남겨 주시면 바로 상담으로 이어드립니다. 무엇을 고칠지 몰라도 괜찮습니다. 현장을 보고 필요한 것부터 설명드립니다.</p>
+    </div>
+
+    <div class="contact">
+      <div class="cx rv">
+        <h3>바로 연락하기</h3>
+        <div class="cx-info">
+          <a class="cx-row" href="tel:050714548990">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></span>
+            <span class="tx"><b>0507-1454-8990</b><span>대표 상담번호 · 전화 연결</span></span>
+            <span class="ar">›</span>
+          </a>
+          <a class="cx-row" href="https://pf.kakao.com/_tjuxfX" target="_blank" rel="noopener">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 10 10 0 0 1-3.4-.6L3 21l1.7-4.3A8.3 8.3 0 0 1 3 11.5C3 7 7 3.5 12 3.5s9 3.5 9 8Z"/></svg></span>
+            <span class="tx"><b>카카오톡 채널 상담</b><span>잡부스 웍스 채널로 연결</span></span>
+            <span class="ar">›</span>
+          </a>
+          <a class="cx-row" href="https://jobboothworks.blogspot.com" target="_blank" rel="noopener">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v18H6.5A2.5 2.5 0 0 1 4 18.5Z"/><path d="M8 7.5h7M8 11h7"/></svg></span>
+            <span class="tx"><b>공식 블로그</b><span>jobboothworks.blogspot.com</span></span>
+            <span class="ar">›</span>
+          </a>
+          <a class="cx-row" href="https://www.instagram.com/jobooth.works" target="_blank" rel="noopener">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></span>
+            <span class="tx"><b>인스타그램</b><span>@jobooth.works</span></span>
+            <span class="ar">›</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="cx rv">
+        <form id="qform" novalidate>
+          <h3>상담 신청서</h3>
+          <div class="grid2">
+            <div class="fld" id="f-name">
+              <label for="name">성함 <i>*</i></label>
+              <input id="name" name="name" type="text" inputmode="text" autocomplete="name" placeholder="김윤범">
+              <span class="err">성함을 입력해 주세요.</span>
+            </div>
+            <div class="fld" id="f-phone">
+              <label for="phone">연락처 <i>*</i></label>
+              <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000">
+              <span class="err">연락 가능한 번호를 입력해 주세요.</span>
+            </div>
+          </div>
+          <div class="fld" id="f-area">
+            <label for="area">시공 지역</label>
+            <select id="area" name="area">
+              <option value="">선택해 주세요</option>
+              <option>제주시 동지역</option>
+              <option>애월읍</option>
+              <option>한림·한경</option>
+              <option>서귀포시</option>
+              <option>기타</option>
+            </select>
+          </div>
+          <div class="fld" id="f-work">
+            <label for="work">공정 선택</label>
+            <select id="work" name="work">
+              <option value="">선택해 주세요</option>
+              <option>누수 피해 복구</option>
+              <option>욕실 리모델링</option>
+              <option>옥상·외벽 방수</option>
+              <option>철거</option>
+              <option>도장</option>
+              <option>기타</option>
+            </select>
+          </div>
+          <div class="fld">
+            <label for="memo">문의 내용</label>
+            <textarea id="memo" name="memo" placeholder="예) 안방 천장에서 물이 새요. 보험 처리도 같이 하고 싶습니다."></textarea>
+          </div>
+          <button class="btn btn-p submit" type="submit">상담 신청하기
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <p class="fineprint">신청 내용은 이 기기에 저장되며, 아래 안내에서 바로 전화·카톡 상담으로 이어집니다.</p>
+        </form>
+
+        <div class="done" id="done">
+          <div class="done-head">
+            <span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <h3>신청 내용이 저장되었습니다</h3>
+          </div>
+          <p class="sub">아래 버튼으로 전화 또는 카카오톡 상담을 바로 이어가실 수 있습니다. 통화하실 때 이 내용을 그대로 말씀하시면 됩니다.</p>
+          <dl id="summary"></dl>
+          <div class="done-cta">
+            <a class="btn btn-p" id="callNow" href="tel:050714548990">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+              0507-1454-8990 전화 상담
+            </a>
+            <a class="btn btn-k" href="https://pf.kakao.com/_tjuxfX" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 10 10 0 0 1-3.4-.6L3 21l1.7-4.3A8.3 8.3 0 0 1 3 11.5C3 7 7 3.5 12 3.5s9 3.5 9 8Z"/></svg>
+              카카오톡으로 상담하기
+            </a>
+          </div>
+          <button class="again" id="again" type="button">새로 신청하기</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-in">
+      <div>
+        <span class="brand">
+          <span class="brand-mark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 4l9 6.5"/><path d="M5.5 9.6V20h13V9.6"/><path d="M9.8 20v-5.6h4.4V20"/></svg>
+          </span>
+          <span class="brand-tx"><b>잡부스웍스</b><span>JABOOS WORKS</span></span>
+        </span>
+        <p style="font-size:13px;line-height:1.75;max-width:360px">제주 누수 피해 복구 · 욕실 리모델링 · 옥상·외벽 방수.<br>진단부터 시공, 사후관리까지 책임집니다.</p>
+      </div>
+      <div>
+        <dl>
+          <div><dt>상호</dt><dd>잡부스웍스 (JABOOS WORKS)</dd></div>
+          <div><dt>대표</dt><dd>김윤범</dd></div>
+          <div><dt>사업자등록번호</dt><dd>517-40-00668</dd></div>
+          <div><dt>주소</dt><dd>제주특별자치도 제주시 애월읍 장소로 332-1</dd></div>
+          <div><dt>서비스 지역</dt><dd>제주시·서귀포시 전 지역 (애월·한림·조천·구좌·대정·한경)</dd></div>
+          <div><dt>대표 문의</dt><dd>0507-1454-8990</dd></div>
+        </dl>
+        <div class="links">
+          <a href="https://pf.kakao.com/_tjuxfX" target="_blank" rel="noopener">카카오톡 채널</a>
+          <a href="https://www.instagram.com/jobooth.works" target="_blank" rel="noopener">인스타그램</a>
+          <a href="https://jobboothworks.blogspot.com" target="_blank" rel="noopener">블로그</a>
+        </div>
+        <div class="copy">© <span id="yr">2026</span> JABOOS WORKS. 제주 인테리어·집수리·방수 전문.</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ STICKY BOTTOM ============ -->
+<div class="bbar">
+  <a class="b1" href="tel:050714548990">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+    <span class="lb"><b>전화 상담</b><small>0507-1454-8990</small></span>
+  </a>
+  <a class="b2" href="https://pf.kakao.com/_tjuxfX" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 10 10 0 0 1-3.4-.6L3 21l1.7-4.3A8.3 8.3 0 0 1 3 11.5C3 7 7 3.5 12 3.5s9 3.5 9 8Z"/></svg>
+    <span class="lb"><b>카톡 상담</b><small>잡부스 웍스 채널</small></span>
+  </a>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(s,r){return (r||document).querySelector(s)};
+  var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+
+  /* year */
+  $('#yr').textContent = new Date().getFullYear();
+
+  /* header state */
+  var hd = $('#hd');
+  var onScroll = function(){
+    if(window.scrollY > 24){ hd.classList.add('solid'); } else { hd.classList.remove('solid'); }
+  };
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* drawer */
+  var drawer = $('#drawer');
+  function openDrawer(o){
+    drawer.classList.toggle('open', o);
+    drawer.setAttribute('aria-hidden', o ? 'false' : 'true');
+    document.body.style.overflow = o ? 'hidden' : '';
+  }
+  $('#menuBtn').addEventListener('click', function(){ openDrawer(true); });
+  $('#drawerX').addEventListener('click', function(){ openDrawer(false); });
+  $$('#drawer a').forEach(function(a){ a.addEventListener('click', function(){ openDrawer(false); }); });
+
+  /* smooth scroll (account for fixed header) */
+  $$('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href');
+      if(id.length < 2) return;
+      var t = document.getElementById(id.slice(1));
+      if(!t) return;
+      e.preventDefault();
+      var top = t.getBoundingClientRect().top + window.pageYOffset - (window.innerWidth < 900 ? 56 : 66);
+      window.scrollTo({top: Math.max(0, top), behavior: 'smooth'});
+    });
+  });
+
+  /* reveal */
+  var rv = $$('.rv');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+    rv.forEach(function(el, i){
+      el.style.transitionDelay = Math.min(i % 4, 3) * 70 + 'ms';
+      io.observe(el);
+    });
+  } else {
+    rv.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* hero slide show: cross-fade + ken burns */
+  (function(){
+    var track = $('#hsTrack');
+    if(!track) return;
+    var slides = Array.prototype.slice.call(track.querySelectorAll('.hs'));
+    if(slides.length < 2) return;
+    var dots = $$('#hsDots button');
+    var capWrap = $('#hsCapWrap'), capEl = $('#hsCap'), idxEl = $('#hsIdx');
+    var DUR = 6800;
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var i = 0, timer = null;
+
+    function show(n){
+      i = ((n % slides.length) + slides.length) % slides.length;
+      slides.forEach(function(s, k){ s.classList.toggle('on', k === i); });
+      dots.forEach(function(d, k){
+        d.classList.toggle('on', k === i);
+        d.setAttribute('aria-current', k === i ? 'true' : 'false');
+      });
+      if(capWrap){
+        capWrap.classList.add('sw');
+        window.setTimeout(function(){
+          if(capEl) capEl.textContent = slides[i].getAttribute('data-cap') || '';
+          if(idxEl) idxEl.textContent = ('0' + (i + 1)).slice(-2);
+          capWrap.classList.remove('sw');
+        }, reduce ? 0 : 200);
+      }
+      if(!reduce){
+        var img = slides[i].querySelector('img');
+        if(img){ img.style.animation = 'none'; void img.offsetWidth; img.style.animation = ''; }
+      }
+    }
+    function stop(){ if(timer){ window.clearInterval(timer); timer = null; } }
+    function start(){ stop(); if(!reduce && !document.hidden) timer = window.setInterval(function(){ show(i + 1); }, DUR); }
+
+    dots.forEach(function(d, k){
+      d.addEventListener('click', function(){ show(k); start(); });
+    });
+
+    /* swipe between field shots on touch screens */
+    var heroEl = $('#top'), sx = 0, sy = 0, tracking = false;
+    heroEl.addEventListener('touchstart', function(e){
+      if(e.touches.length !== 1) return;
+      tracking = true; sx = e.touches[0].clientX; sy = e.touches[0].clientY;
+    }, {passive:true});
+    heroEl.addEventListener('touchend', function(e){
+      if(!tracking) return;
+      tracking = false;
+      var t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+      if(Math.abs(dx) > 46 && Math.abs(dx) > Math.abs(dy) * 1.4){
+        show(i + (dx < 0 ? 1 : -1)); start();
+      }
+    }, {passive:true});
+
+    document.addEventListener('visibilitychange', function(){
+      if(document.hidden){ stop(); } else { start(); }
+    });
+
+    show(0);
+    start();
+  })();
+
+  /* active nav */
+  var ids = ['service','principle','waterproof','insure','case','contact'];
+  var links = $$('#nav a');
+  if('IntersectionObserver' in window){
+    var navIO = new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        if(!en.isIntersecting) return;
+        var id = en.target.id;
+        links.forEach(function(l){
+          l.classList.toggle('on', l.getAttribute('href') === '#' + id);
+        });
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    ids.forEach(function(id){ var el = document.getElementById(id); if(el) navIO.observe(el); });
+  }
+
+  /* form */
+  var form = $('#qform'), done = $('#done'), summary = $('#summary');
+  var KEY_PREFIX = 'jaboos.request.';
+
+  function store(k, v){ try{ localStorage.setItem(k, v); }catch(e){} }
+  function load(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
+
+  function setBad(id, bad){ document.getElementById(id).classList.toggle('bad', !!bad); }
+
+  var nameEl = $('#name'), phoneEl = $('#phone'), areaEl = $('#area'), workEl = $('#work'), memoEl = $('#memo');
+
+  /* prefill from the last request saved on this device */
+  var last = load('jaboos.last');
+  if(last){
+    try{
+      var p = JSON.parse(last);
+      if(p && p.name) nameEl.value = p.name;
+      if(p && p.phone) phoneEl.value = p.phone;
+      if(p && p.area) areaEl.value = p.area;
+    }catch(e){}
+  }
+
+  [nameEl, phoneEl].forEach(function(el){
+    el.addEventListener('input', function(){
+      setBad(el === nameEl ? 'f-name' : 'f-phone', false);
+    });
+  });
+
+  function digits(s){ return (s||'').replace(/[^0-9]/g,''); }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var okName = nameEl.value.trim().length > 0;
+    var okPhone = digits(phoneEl.value).length >= 9;
+    setBad('f-name', !okName);
+    setBad('f-phone', !okPhone);
+    if(!okName){ nameEl.focus(); return; }
+    if(!okPhone){ phoneEl.focus(); return; }
+
+    var rec = {
+      name: nameEl.value.trim(),
+      phone: phoneEl.value.trim(),
+      area: areaEl.value,
+      work: workEl.value,
+      memo: memoEl.value.trim(),
+      at: new Date().toISOString()
+    };
+
+    var id = String(Date.now());
+    store(KEY_PREFIX + id, JSON.stringify(rec));
+    store('jaboos.last', JSON.stringify(rec));
+
+    summary.innerHTML = '';
+    [['성함', rec.name], ['연락처', rec.phone], ['지역', rec.area || '미선택'], ['공정', rec.work || '미선택'], ['문의', rec.memo || '—']].forEach(function(row){
+      var d = document.createElement('div');
+      var dt = document.createElement('dt'); dt.textContent = row[0];
+      var dd = document.createElement('dd'); dd.textContent = row[1];
+      d.appendChild(dt); d.appendChild(dd);
+      summary.appendChild(d);
+    });
+
+    /* 가려진 신청서 대신 결과를 보여준다 */
+    form.style.display = 'none';
+    done.classList.add('show');
+    done.scrollIntoView({behavior:'smooth', block:'center'});
+  });
+
+  $('#again').addEventListener('click', function(){
+    done.classList.remove('show');
+    form.style.display = '';
+    memoEl.value = '';
+    memoEl.focus({preventScroll:true});
+  });
+
+  /* keep the page's own snapshot fresh when it becomes visible again */
+  document.addEventListener('visibilitychange', function(){
+    if(document.visibilityState === 'visible'){ onScroll(); }
+  });
+})();
+</script>
+</body>
+</html>

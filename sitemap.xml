@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  잡부스웍스 사이트맵
+  - 현재는 한 페이지(index.html) 사이트라 URL 1개입니다.
+  - https://yoonbeomkim.github.io/works 은 배포 주소 확정 후 finalize_site.py 가 실제 주소로 바꿉니다.
+    (GitHub Pages 프로젝트 사이트라면 https://아이디.github.io/저장소이름 처럼 경로까지 포함)
+  - 시공 사례를 별도 페이지로 늘리면 <url> 블록을 같은 형식으로 추가합니다.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://yoonbeomkim.github.io/works/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+
+    <image:image>
+      <image:loc>https://yoonbeomkim.github.io/works/img/og-image.jpg</image:loc>
+      <image:title>잡부스웍스 — 제주 누수복구·욕실·옥상·외벽 방수</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yoonbeomkim.github.io/works/img/slide-roof.jpg</image:loc>
+      <image:title>제주시 도련동 옥상 우레탄 3단계 방수 시공</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yoonbeomkim.github.io/works/img/slide-urethane.jpg</image:loc>
+      <image:title>옥상 우레탄 방수 하도·중도·상도 시공 과정</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yoonbeomkim.github.io/works/img/slide-bath.jpg</image:loc>
+      <image:title>욕실 리모델링 타일·도기 마감</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yoonbeomkim.github.io/works/img/slide-kitchen.jpg</image:loc>
+      <image:title>주택 전체 리모델링 주방 마감</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yoonbeomkim.github.io/works/img/slide-living.jpg</image:loc>
+      <image:title>주택 리모델링 거실 아트월 마감</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yoonbeomkim.github.io/works/img/case-leak.jpg</image:loc>
+      <image:title>삼화부영 7차 천장 누수 피해 복구</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yoonbeomkim.github.io/works/img/case-bath.jpg</image:loc>
+      <image:title>대유대림 아파트 UBR 욕실 올철거 리모델링</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yoonbeomkim.github.io/works/img/case-roof.jpg</image:loc>
+      <image:title>도련동 신축 빌라 옥상 우레탄 방수</image:title>
+    </image:image>
+  </url>
+</urlset>

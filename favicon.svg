@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="잡부스웍스">
+  <rect width="64" height="64" rx="14" fill="#ea580c"/>
+  <g fill="none" stroke="#ffffff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 30 32 14l20 16"/>
+    <path d="M17.5 27.5V49h29V27.5"/>
+    <path d="M27 49V37.5h10V49"/>
+  </g>
+</svg>
