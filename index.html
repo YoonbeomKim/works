@@ -127,8 +127,9 @@ ul{margin:0;padding:0;list-style:none}
 .menu-btn span::before{top:-5.5px}.menu-btn span::after{top:5.5px}
 .drawer{
   position:fixed;inset:0;z-index:70;background:var(--navy);color:#fff;
-  padding:calc(18px + env(safe-area-inset-top)) 24px 30px;
+  padding:calc(18px + env(safe-area-inset-top)) 24px calc(30px + env(safe-area-inset-bottom));
   display:flex;flex-direction:column;gap:2px;
+  overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
   transform:translateY(-100%);transition:transform .35s cubic-bezier(.4,0,.2,1);
 }
 .drawer.open{transform:none}
@@ -136,8 +137,16 @@ ul{margin:0;padding:0;list-style:none}
 .drawer-x{background:transparent;border:0;color:#fff;font-size:26px;line-height:1;padding:6px 4px}
 .drawer a.dl{padding:16px 2px;border-bottom:1px solid rgba(255,255,255,.1);font-size:18px;font-weight:700;display:flex;justify-content:space-between;align-items:center}
 .drawer a.dl small{font-family:'Barlow Condensed',sans-serif;font-size:12px;letter-spacing:.16em;color:var(--muted-2)}
-.drawer .drawer-cta{margin-top:auto;display:flex;flex-direction:column;gap:10px;padding-top:24px}
-.drawer .drawer-cta a{border-radius:12px;padding:14px;text-align:center;font-weight:700}
+.drawer .drawer-cta{margin-top:auto;display:flex;flex-direction:column;gap:10px;padding-top:24px;flex:none}
+.drawer .drawer-cta a{border-radius:12px;padding:14px;text-align:center;font-weight:700;flex:none}
+/* 짧은 화면(모바일 주소창 포함)에서도 메뉴가 한 화면에 들어오게 */
+@media (max-height:780px){
+  .drawer{padding-top:calc(12px + env(safe-area-inset-top));padding-bottom:calc(16px + env(safe-area-inset-bottom))}
+  .drawer-top{margin-bottom:12px}
+  .drawer a.dl{padding:11px 2px;font-size:16.5px}
+  .drawer .drawer-cta{padding-top:14px;gap:8px}
+  .drawer .drawer-cta a{padding:12px}
+}
 
 /* ---------- buttons ---------- */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;padding:14px 22px;font-weight:700;font-size:15.5px;border:1px solid transparent;transition:transform .18s ease,background .2s,box-shadow .2s,border-color .2s;letter-spacing:-.02em}
@@ -211,12 +220,15 @@ ul{margin:0;padding:0;list-style:none}
 .hero-in > *:nth-child(3){animation-delay:.34s}
 .hero-in > *:nth-child(4){animation-delay:.46s}
 .hero-in > *:nth-child(5){animation-delay:.58s}
-.hero-label{display:inline-flex;align-items:center;gap:9px;font-family:'Barlow Condensed',sans-serif;
+.hero-label{display:flex;flex-wrap:wrap;align-items:center;row-gap:2px;font-family:'Barlow Condensed',sans-serif;
   text-transform:uppercase;letter-spacing:.2em;font-size:12.5px;font-weight:600;color:var(--accent-2);margin-bottom:18px}
-.hero-label::before{content:"";width:26px;height:1px;background:var(--accent)}
+.hero-label::before{content:"";width:26px;height:1px;background:var(--accent);flex:none;margin-right:9px}
+.hero-label>span{white-space:nowrap}
+.hero-label>span:not(:last-child)::after{content:"·";margin:0 8px;opacity:.7}
+.hero-label i.hl-br{flex-basis:100%;height:0;margin:0}
 .hero h1{font-size:clamp(31px,8.4vw,54px);line-height:1.22;letter-spacing:-.045em;font-weight:800;text-shadow:0 2px 30px rgba(11,18,32,.55)}
 .hero h1 em{font-style:normal;color:#fff;white-space:nowrap;background-image:linear-gradient(rgba(234,88,12,.38),rgba(234,88,12,.38));background-repeat:no-repeat;background-size:100% .3em;background-position:0 84%;padding:0 2px}
-.hero p.lead{margin-top:18px;font-size:15.5px;line-height:1.75;color:rgba(232,238,246,.88);max-width:500px;text-shadow:0 1px 18px rgba(11,18,32,.5)}
+.hero p.lead{margin-top:18px;font-size:15.5px;line-height:1.75;color:rgba(232,238,246,.88);max-width:500px;text-shadow:0 1px 18px rgba(11,18,32,.5);word-break:keep-all}
 .hero p.lead b{color:#fff;font-weight:700}
 .hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 .hero-cta .btn{flex:1 1 200px}
@@ -456,7 +468,7 @@ form .submit{margin-top:4px;width:100%;padding:16px;border-radius:12px;font-size
   .hs-ui-in{flex-direction:row;align-items:center;justify-content:flex-end;gap:20px}
   .hs-dots button{width:26px}
   .hero p.lead{font-size:16.5px}
-  .svc{grid-template-columns:repeat(3,1fr);gap:18px}
+  .svc{grid-template-columns:1fr 1fr;gap:18px}
   .card{padding:30px 26px 26px}
   .wp{grid-template-columns:1fr 1.05fr;gap:48px}
   .cases{grid-template-columns:repeat(2,1fr);gap:18px}
@@ -776,9 +788,9 @@ form .submit{margin-top:4px;width:100%;padding:16px;border-radius:12px;font-size
 
   <div class="wrap">
     <div class="hero-in">
-      <span class="hero-label">Jeju · Leak Repair · Bathroom · Waterproofing</span>
+      <span class="hero-label"><span>Jeju</span><span>Leak Repair</span><span>Bathroom</span><i class="hl-br"></i><span>Demolition</span><span>Waterproofing</span></span>
       <h1>대형 브랜드 수준의<br><em>기준으로</em> 시공합니다.</h1>
-      <p class="lead">제주 누수 피해 복구부터 욕실 리모델링, 옥상·외벽 방수까지.<br>
+      <p class="lead">제주 누수 피해 복구부터 욕실 리모델링, 철거, 옥상·외벽 방수까지.<br>
       <b>진단부터 시공, 사후관리까지</b> 책임지는 제주 서비스 브랜드 잡부스웍스입니다.</p>
       <div class="hero-cta">
         <a class="btn btn-p" href="#contact">무료 현장 진단 신청
@@ -801,7 +813,7 @@ form .submit{margin-top:4px;width:100%;padding:16px;border-radius:12px;font-size
 <!-- ============ FACTS ============ -->
 <div class="facts">
   <div class="wrap facts-in">
-    <div class="fact"><b>3<i>개</i></b><span>핵심 시공 분야</span></div>
+    <div class="fact"><b>4<i>개</i></b><span>핵심 시공 분야</span></div>
     <div class="fact"><b>100<i>%</i></b><span>현장 실사 · 투명 견적</span></div>
     <div class="fact"><b>5<i>원칙</i></b><span>잡부스웍스 시공 기준</span></div>
     <div class="fact"><b>AS</b><span>시공 후 사후관리 보증</span></div>
@@ -813,7 +825,7 @@ form .submit{margin-top:4px;width:100%;padding:16px;border-radius:12px;font-size
   <div class="wrap">
     <div class="sec-head rv">
       <div class="eyebrow">What we do</div>
-      <h2 class="h2">잡부스웍스가 책임지는<br><span>세 가지 시공</span></h2>
+      <h2 class="h2">잡부스웍스가 책임지는<br><span>네 가지 시공</span></h2>
       <p class="sec-sub">단순한 시공 업체가 아닙니다. 문제를 정확히 진단하고, 꼭 필요한 공사만 제안하고, 시공 이후까지 책임집니다.</p>
     </div>
 
@@ -865,9 +877,31 @@ form .submit{margin-top:4px;width:100%;padding:16px;border-radius:12px;font-size
       <article class="card rv">
         <div class="svc-top">
           <span class="ico">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 4l9 5.5"/><path d="M5 11v9h14v-9"/><path d="M9.5 20v-5h5v5"/><path d="M3 9.5h18"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13.6 4.1 20 10.5l-2.4 2.4-6.4-6.4z"/><path d="M12.4 8.7 4.8 16.3a2 2 0 0 0 2.8 2.8l7.6-7.6"/></svg>
           </span>
           <span class="svc-num">03</span>
+        </div>
+        <h3><small>Demolition &amp; Clearance</small>철거·원상복구<br>및 뒷공정</h3>
+        <p class="desc">상가 원상복구부터 주택 내부 철거까지. 철거만 하고 끝내지 않고 폐기물 처리와 뒷공정까지 한 번에 정리합니다.</p>
+        <ul class="chk">
+          <li>상가·사무실 원상복구 철거</li>
+          <li>주택 내부·구옥 전체 철거</li>
+          <li>욕실·주방 부분 철거, 타일 타격</li>
+          <li>폐기물 반출·처리, 마대 작업</li>
+          <li>철거 후 욕실·타일·목공·도장 뒷공정</li>
+        </ul>
+        <div class="tagline">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M6.5 20 9 9h6l2.5 11"/><path d="M9 9V6h6v3"/></svg>
+          철거부터 뒷공정까지 한 번에
+        </div>
+      </article>
+
+      <article class="card rv">
+        <div class="svc-top">
+          <span class="ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 4l9 5.5"/><path d="M5 11v9h14v-9"/><path d="M9.5 20v-5h5v5"/><path d="M3 9.5h18"/></svg>
+          </span>
+          <span class="svc-num">04</span>
         </div>
         <h3><small>Roof &amp; Exterior</small>옥상 &amp; 외벽<br>방수</h3>
         <p class="desc">강풍·습기·염무가 심한 제주 기후에 맞춘 우레탄 3단계 방수와 외벽 코팅입니다.</p>
@@ -888,11 +922,11 @@ form .submit{margin-top:4px;width:100%;padding:16px;border-radius:12px;font-size
     <div class="extra rv">
       <b>그 외 공정</b>
       <div class="chips">
-        <span>상가 원상복구 철거</span>
-        <span>주택 내부 철거</span>
         <span>실내 도장 (페인트·에나멜)</span>
-        <span>외벽 스타코</span>
+        <span>외벽 스타코·도장</span>
         <span>목공·경량철골·파티션</span>
+        <span>도배·마감 보수</span>
+        <span>부분 보수·실리콘 보강</span>
       </div>
     </div>
   </div>
