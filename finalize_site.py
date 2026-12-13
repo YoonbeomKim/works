@@ -20,12 +20,21 @@ ROOT = Path(__file__).resolve().parent
 TOKEN = "__SITE_URL__"
 SITE_FILES = ["index.html", "sitemap.xml", "robots.txt", "llms.txt"]
 
-# 절대 들어가면 안 되는 값 (개인번호 · 다른 상호)
+# 절대 들어가면 안 되는 값 (개인번호)
 FORBIDDEN = [
     "010-3161-8989", "01031618989", "010 3161 8989",
     "010-3922-2323", "01039222323", "010 3922 2323",
-    "범페니", "BOMPANY", "bompany", "Bompany",
 ]
+
+# 다른 상호 이름은 공개 저장소에 적지 않습니다.
+# 저장소에 올리지 않는 forbidden-extra.txt(.gitignore 등록)에 한 줄에 한 개씩 적으면 함께 검사합니다.
+EXTRA_FILE = ROOT / "forbidden-extra.txt"
+if EXTRA_FILE.exists():
+    FORBIDDEN += [
+        w.strip()
+        for w in EXTRA_FILE.read_text(encoding="utf-8").splitlines()
+        if w.strip() and not w.startswith("#")
+    ]
 
 errors: list[str] = []
 warns: list[str] = []
