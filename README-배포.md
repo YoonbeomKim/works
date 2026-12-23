@@ -1,6 +1,6 @@
 # 잡부스웍스 공식 홈페이지 (공개 웹 배포판)
 
-제주 누수 피해 복구 · 욕실 리모델링 · 옥상·외벽 방수 · 철거·도장 — **잡부스웍스(JABOOS WORKS)** 공개 홈페이지입니다.
+제주 누수 피해 복구 · 욕실 리모델링 · 옥상·외벽 방수 · 철거·도장 · 상가·사무실 유리 파티션 — **잡부스웍스(JABOOS WORKS)** 공개 홈페이지입니다.
 Pickle 미니앱(`mini-apps/jaboosworks/`)의 최신 디자인을 그대로 쓰되, 검색엔진·AI 검색이 읽을 수 있도록
 SEO/GEO(구조화 데이터·FAQ·사이트맵)를 더한 **정적 사이트 빌드**입니다. 미니앱 원본은 건드리지 않았습니다.
 
@@ -14,6 +14,12 @@ SEO/GEO(구조화 데이터·FAQ·사이트맵)를 더한 **정적 사이트 빌
 | --- | --- |
 | `index.html` | 홈페이지 본문 + `<head>` 메타(SEO·Open Graph·Twitter) + JSON-LD 구조화 데이터 |
 | `qr.html` | 명함 QR용 간단 소개 페이지(링크트리형): 채널 바로가기·소비자 자료·사연 메일·무료 사진 진단 |
+
+### 2026-12-24 추가: 상가·사무실 공간 구축(유리 파티션)
+
+- 사업분야(Five 공정)에 `05 / OFFICE & PARTITION` 카드를 추가하고, `#space` 섹션(`상가·사무실 공간 구축, 파티션 하나로 끝내지 않습니다`)을 신설했습니다.
+- 파티션 상세 안내 버튼은 `https://yoonbeomkim.github.io/crossplan-jeju/` (크로스플랜 제주점 안내 페이지)로 연결됩니다.
+- 카드·본문·JSON-LD·`llms.txt`의 파티션 키워드는 크로스플랜 제품·잡부스웍스 시공 문구로만 쓰고, 다른 업체·다른 상호 이름은 넣지 않습니다.
 | `img/` | 시공 사진 8장 + `og-image.jpg`(1200×630 공유 카드) |
 | `favicon.svg`, `apple-touch-icon.png` | 아이콘 |
 | `robots.txt` | 전체 허용 + Sitemap 안내 + AI 크롤러(GPTBot·ClaudeBot·PerplexityBot 등) 명시 허용 |
@@ -31,7 +37,7 @@ SEO/GEO(구조화 데이터·FAQ·사이트맵)를 더한 **정적 사이트 빌
 - JSON-LD `@graph`
   - `HomeAndConstructionBusiness` — 상호·대표번호 0507-1454-8990·주소·좌표·사업자번호·개업일·서비스 지역(제주시/서귀포시/애월·한림·조천·구좌·대정·한경)·취급 서비스 5종·공식 채널
   - `WebSite`, `WebPage`
-  - `FAQPage` — 6문항, 본문 FAQ 섹션과 문구 완전 일치
+  - `FAQPage` — 8문항, 본문 FAQ 섹션과 문구 완전 일치
 - `llms.txt` — ChatGPT·퍼플렉시티 같은 AI 검색이 읽는 요약
 
 ## 배포 절차 (이미 완료된 상태)
